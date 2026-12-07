@@ -1,0 +1,4326 @@
+{
+  "meta": {
+    "importedAt": "2026-04-27T02:49:41.748Z",
+    "sourceFile": "C:\\Users\\asmaa\\Downloads\\Final Database.sql",
+    "nextIds": {
+      "users": 24,
+      "student_profiles": 68,
+      "saved_roadmaps": 2,
+      "jobs": 18,
+      "programs": 13,
+      "courses": 49
+    }
+  },
+  "users": [
+    {
+      "id": 21,
+      "email": "Amal@gmail.com",
+      "password_hash": "$2b$10$2te/VsQa3Ul.nMegxc6QkO14reLqm/fYTWzBMFti5FXUktaa5prfu",
+      "role": "user",
+      "created_at": "2026-04-22 15:13:44.737791",
+      "name": "Amal"
+    },
+    {
+      "id": 22,
+      "email": "test@gmail.com",
+      "password_hash": "$2b$10$TDw9gDy952Xm8u.F2Ab1Eu/crBRkY/zvFoHCkeSfJDvskODDnel8u",
+      "role": "user",
+      "created_at": "2026-04-23 12:17:04.82331",
+      "name": "Amal"
+    },
+    {
+      "id": 23,
+      "email": "asoon.74436@gmail.com",
+      "password_hash": "$2b$10$1OCY9bN0M3g/NiUPtE5U7OZlDe/Kk0UTSg0FBk0S3dYGgOYev.i/O",
+      "role": "user",
+      "created_at": "2026-04-27T03:26:02.189Z",
+      "name": "Asma Rashed Alzahmi"
+    },
+    {
+      "id": 24,
+      "email": "asma@gmail.com",
+      "password_hash": "$2b$10$KuSQpscPbkAUlr2wq.mleO1zTwZ9l6ZF98GhaS3uttWAW5.dtjzD.",
+      "role": "user",
+      "created_at": "2026-04-27T08:45:06.298Z",
+      "name": "asma"
+    }
+  ],
+  "student_profiles": [
+    {
+      "id": 48,
+      "university": "uaeu",
+      "year_of_study": "4th Year",
+      "gpa": 3,
+      "major": "CS",
+      "current_rol": "Student",
+      "technical_skills": [
+        "Generative AI",
+        "Cybersecurity",
+        "Artificial Intelligence"
+      ],
+      "soft_skills": [
+        "Customer Service"
+      ],
+      "certifications": [
+        "Deep Learning Specialization"
+      ],
+      "study_budget": "50,000 - 100,000 AED",
+      "scholarship_needed": "Yes",
+      "expected_salary": "10,000 - 15,000 AED",
+      "timeline": "6 months",
+      "preferred_location": "Sharjah",
+      "future_goals": null,
+      "personality_answers": {
+        "q1": 4,
+        "q2": 3,
+        "q3": 3,
+        "q4": 3,
+        "q5": 3,
+        "q6": 4,
+        "q7": 4
+      },
+      "created_at": "2026-04-23 12:57:33.699087",
+      "tools": [
+        "Microsoft 365"
+      ],
+      "preferred_field": "Artificial Intelligence",
+      "user_id": 22,
+      "is_draft": false,
+      "last_completed_step": 4,
+      "updated_at": "2026-04-23 14:16:51.145408"
+    },
+    {
+      "id": 49,
+      "university": "uaeu",
+      "year_of_study": "2nd Year",
+      "gpa": 2,
+      "major": "cs",
+      "current_rol": null,
+      "technical_skills": [
+        "Embedded Systems",
+        "Distributed Systems"
+      ],
+      "soft_skills": [],
+      "certifications": [],
+      "study_budget": "100,000 - 200,000 AED",
+      "scholarship_needed": "No",
+      "expected_salary": "15,000 - 20,000 AED",
+      "timeline": "1 year",
+      "preferred_location": "Dubai",
+      "future_goals": null,
+      "personality_answers": {
+        "q1": 3,
+        "q2": 4,
+        "q3": 3,
+        "q4": 3,
+        "q5": 3,
+        "q6": 4,
+        "q7": 3
+      },
+      "created_at": "2026-04-23 14:30:16.505404",
+      "tools": [],
+      "preferred_field": "Information Technology",
+      "user_id": 21,
+      "is_draft": false,
+      "last_completed_step": 4,
+      "updated_at": "2026-04-23 14:42:51.192494"
+    },
+    {
+      "id": 50,
+      "university": "uaeu",
+      "year_of_study": "2nd Year",
+      "gpa": 2,
+      "major": "cs",
+      "current_rol": null,
+      "technical_skills": [
+        "Embedded Systems",
+        "Distributed Systems"
+      ],
+      "soft_skills": [],
+      "certifications": [],
+      "study_budget": "100,000 - 200,000 AED",
+      "scholarship_needed": "No",
+      "expected_salary": "15,000 - 20,000 AED",
+      "timeline": "1 year",
+      "preferred_location": "Dubai",
+      "future_goals": null,
+      "personality_answers": {
+        "q1": 3,
+        "q2": 4,
+        "q3": 3,
+        "q4": 3,
+        "q5": 3,
+        "q6": 4,
+        "q7": 3
+      },
+      "created_at": "2026-04-23 14:46:07.135397",
+      "tools": [],
+      "preferred_field": "Information Technology",
+      "user_id": 21,
+      "is_draft": false,
+      "last_completed_step": 4,
+      "updated_at": "2026-04-23 14:46:07.135397"
+    },
+    {
+      "id": 51,
+      "university": "uaeu",
+      "year_of_study": "5th Year",
+      "gpa": 3,
+      "major": "CS",
+      "current_rol": "Student",
+      "technical_skills": [
+        "Data Mining"
+      ],
+      "soft_skills": [
+        "Client Management"
+      ],
+      "certifications": [
+        "Data Science Specialization"
+      ],
+      "study_budget": "100,000 - 200,000 AED",
+      "scholarship_needed": "Yes",
+      "expected_salary": "10,000 - 15,000 AED",
+      "timeline": "6 months",
+      "preferred_location": "Umm Al Quwain",
+      "future_goals": null,
+      "personality_answers": {
+        "q1": 4,
+        "q2": 5,
+        "q3": 3,
+        "q4": 5,
+        "q5": 3,
+        "q6": 3,
+        "q7": 3
+      },
+      "created_at": "2026-04-23 14:47:18.449556",
+      "tools": [
+        "Microsoft 365"
+      ],
+      "preferred_field": "Cybersecurity",
+      "user_id": 21,
+      "is_draft": false,
+      "last_completed_step": 4,
+      "updated_at": "2026-04-23 15:27:06.737397"
+    },
+    {
+      "id": 38,
+      "university": "uaeu",
+      "year_of_study": "1st Year",
+      "gpa": 3,
+      "major": "CS",
+      "current_rol": "Student",
+      "technical_skills": [
+        "Algorithms & Data Structures",
+        "Data Engineering"
+      ],
+      "soft_skills": [
+        "Critical Thinking",
+        "Presentation Skills"
+      ],
+      "certifications": [
+        "CCNA",
+        "Data Science Specialization"
+      ],
+      "study_budget": "50,000 - 100,000 AED",
+      "scholarship_needed": "No",
+      "expected_salary": "15,000 - 20,000 AED",
+      "timeline": "6 months",
+      "preferred_location": "Dubai",
+      "future_goals": null,
+      "personality_answers": {
+        "q1": 3,
+        "q2": 4,
+        "q3": 3,
+        "q4": 3,
+        "q5": 4,
+        "q6": 3,
+        "q7": 5
+      },
+      "created_at": "2026-04-22 15:19:10.579193",
+      "tools": [
+        "Collaboration Tools",
+        "Kubernetes"
+      ],
+      "preferred_field": "Cybersecurity",
+      "user_id": 21,
+      "is_draft": false,
+      "last_completed_step": 4,
+      "updated_at": "2026-04-23 12:09:57.710052"
+    },
+    {
+      "id": 39,
+      "university": "uaeu",
+      "year_of_study": "1st Year",
+      "gpa": 3,
+      "major": "CS",
+      "current_rol": "Student",
+      "technical_skills": [
+        "Algorithms & Data Structures",
+        "Data Engineering"
+      ],
+      "soft_skills": [
+        "Critical Thinking",
+        "Presentation Skills"
+      ],
+      "certifications": [
+        "CCNA",
+        "Data Science Specialization"
+      ],
+      "study_budget": "50,000 - 100,000 AED",
+      "scholarship_needed": "No",
+      "expected_salary": "15,000 - 20,000 AED",
+      "timeline": "6 months",
+      "preferred_location": "Dubai",
+      "future_goals": null,
+      "personality_answers": {
+        "q1": 3,
+        "q2": 4,
+        "q3": 3,
+        "q4": 3,
+        "q5": 4,
+        "q6": 3,
+        "q7": 5
+      },
+      "created_at": "2026-04-22 15:29:43.12995",
+      "tools": [
+        "Collaboration Tools",
+        "Kubernetes"
+      ],
+      "preferred_field": "Cybersecurity",
+      "user_id": 21,
+      "is_draft": false,
+      "last_completed_step": 4,
+      "updated_at": "2026-04-23 12:09:57.710052"
+    },
+    {
+      "id": 40,
+      "university": "uaeu",
+      "year_of_study": "1st Year",
+      "gpa": 3,
+      "major": "CS",
+      "current_rol": "Student",
+      "technical_skills": [
+        "Algorithms & Data Structures",
+        "Data Engineering"
+      ],
+      "soft_skills": [
+        "Critical Thinking",
+        "Presentation Skills"
+      ],
+      "certifications": [
+        "CCNA",
+        "Data Science Specialization"
+      ],
+      "study_budget": "50,000 - 100,000 AED",
+      "scholarship_needed": "No",
+      "expected_salary": "15,000 - 20,000 AED",
+      "timeline": "6 months",
+      "preferred_location": "Dubai",
+      "future_goals": null,
+      "personality_answers": {
+        "q1": 3,
+        "q2": 4,
+        "q3": 3,
+        "q4": 3,
+        "q5": 4,
+        "q6": 3,
+        "q7": 5
+      },
+      "created_at": "2026-04-22 16:47:55.077553",
+      "tools": [
+        "Collaboration Tools",
+        "Kubernetes"
+      ],
+      "preferred_field": "Cybersecurity",
+      "user_id": 21,
+      "is_draft": false,
+      "last_completed_step": 4,
+      "updated_at": "2026-04-23 12:09:57.710052"
+    },
+    {
+      "id": 41,
+      "university": "uaeu",
+      "year_of_study": "1st Year",
+      "gpa": 3,
+      "major": "CS",
+      "current_rol": "Student",
+      "technical_skills": [
+        "Algorithms & Data Structures",
+        "Data Engineering"
+      ],
+      "soft_skills": [
+        "Critical Thinking",
+        "Presentation Skills"
+      ],
+      "certifications": [
+        "CCNA",
+        "Data Science Specialization"
+      ],
+      "study_budget": "50,000 - 100,000 AED",
+      "scholarship_needed": "No",
+      "expected_salary": "15,000 - 20,000 AED",
+      "timeline": "6 months",
+      "preferred_location": "Dubai",
+      "future_goals": null,
+      "personality_answers": {
+        "q1": 3,
+        "q2": 4,
+        "q3": 3,
+        "q4": 3,
+        "q5": 4,
+        "q6": 3,
+        "q7": 5
+      },
+      "created_at": "2026-04-22 18:36:55.528599",
+      "tools": [
+        "Collaboration Tools",
+        "Kubernetes"
+      ],
+      "preferred_field": "Cybersecurity",
+      "user_id": 21,
+      "is_draft": false,
+      "last_completed_step": 4,
+      "updated_at": "2026-04-23 12:09:57.710052"
+    },
+    {
+      "id": 42,
+      "university": "uaeu",
+      "year_of_study": "1st Year",
+      "gpa": 3,
+      "major": "CS",
+      "current_rol": "Student",
+      "technical_skills": [
+        "Algorithms & Data Structures",
+        "Data Engineering"
+      ],
+      "soft_skills": [
+        "Critical Thinking",
+        "Presentation Skills"
+      ],
+      "certifications": [
+        "CCNA",
+        "Data Science Specialization"
+      ],
+      "study_budget": "50,000 - 100,000 AED",
+      "scholarship_needed": "No",
+      "expected_salary": "15,000 - 20,000 AED",
+      "timeline": "6 months",
+      "preferred_location": "Dubai",
+      "future_goals": null,
+      "personality_answers": {
+        "q1": 3,
+        "q2": 4,
+        "q3": 3,
+        "q4": 3,
+        "q5": 4,
+        "q6": 3,
+        "q7": 5
+      },
+      "created_at": "2026-04-22 18:39:08.599501",
+      "tools": [
+        "Collaboration Tools",
+        "Kubernetes"
+      ],
+      "preferred_field": "Cybersecurity",
+      "user_id": 21,
+      "is_draft": false,
+      "last_completed_step": 4,
+      "updated_at": "2026-04-23 12:09:57.710052"
+    },
+    {
+      "id": 43,
+      "university": "uaeu",
+      "year_of_study": "1st Year",
+      "gpa": 3,
+      "major": "CS",
+      "current_rol": "Student",
+      "technical_skills": [
+        "Algorithms & Data Structures",
+        "Data Engineering"
+      ],
+      "soft_skills": [
+        "Critical Thinking",
+        "Presentation Skills"
+      ],
+      "certifications": [
+        "CCNA",
+        "Data Science Specialization"
+      ],
+      "study_budget": "50,000 - 100,000 AED",
+      "scholarship_needed": "No",
+      "expected_salary": "15,000 - 20,000 AED",
+      "timeline": "6 months",
+      "preferred_location": "Dubai",
+      "future_goals": null,
+      "personality_answers": {
+        "q1": 1,
+        "q2": 4,
+        "q3": 3,
+        "q4": 3,
+        "q5": 4,
+        "q6": 3,
+        "q7": 5
+      },
+      "created_at": "2026-04-22 22:21:51.542173",
+      "tools": [
+        "Collaboration Tools",
+        "Kubernetes"
+      ],
+      "preferred_field": "Cybersecurity",
+      "user_id": 21,
+      "is_draft": false,
+      "last_completed_step": 4,
+      "updated_at": "2026-04-23 12:09:57.710052"
+    },
+    {
+      "id": 44,
+      "university": "uaeu",
+      "year_of_study": "1st Year",
+      "gpa": 3,
+      "major": "CS",
+      "current_rol": "Student",
+      "technical_skills": [
+        "Algorithms & Data Structures",
+        "Data Engineering"
+      ],
+      "soft_skills": [
+        "Critical Thinking",
+        "Presentation Skills"
+      ],
+      "certifications": [
+        "CCNA",
+        "Data Science Specialization"
+      ],
+      "study_budget": "50,000 - 100,000 AED",
+      "scholarship_needed": "No",
+      "expected_salary": "15,000 - 20,000 AED",
+      "timeline": "6 months",
+      "preferred_location": "Dubai",
+      "future_goals": null,
+      "personality_answers": {
+        "q1": 1,
+        "q2": 4,
+        "q3": 3,
+        "q4": 3,
+        "q5": 4,
+        "q6": 3,
+        "q7": 5
+      },
+      "created_at": "2026-04-22 22:36:32.910186",
+      "tools": [
+        "Collaboration Tools",
+        "Kubernetes"
+      ],
+      "preferred_field": "Cybersecurity",
+      "user_id": 21,
+      "is_draft": false,
+      "last_completed_step": 4,
+      "updated_at": "2026-04-23 12:09:57.710052"
+    },
+    {
+      "id": 45,
+      "university": "uaeu",
+      "year_of_study": "1st Year",
+      "gpa": 3,
+      "major": "CS",
+      "current_rol": "Student",
+      "technical_skills": [
+        "Algorithms & Data Structures",
+        "Data Engineering"
+      ],
+      "soft_skills": [
+        "Critical Thinking",
+        "Presentation Skills"
+      ],
+      "certifications": [
+        "CCNA",
+        "Data Science Specialization"
+      ],
+      "study_budget": "50,000 - 100,000 AED",
+      "scholarship_needed": "No",
+      "expected_salary": "15,000 - 20,000 AED",
+      "timeline": "3 months",
+      "preferred_location": "Dubai",
+      "future_goals": null,
+      "personality_answers": {
+        "q1": 1,
+        "q2": 4,
+        "q3": 3,
+        "q4": 3,
+        "q5": 4,
+        "q6": 3,
+        "q7": 5
+      },
+      "created_at": "2026-04-22 23:01:40.043639",
+      "tools": [
+        "Collaboration Tools",
+        "Kubernetes"
+      ],
+      "preferred_field": "Cybersecurity",
+      "user_id": 21,
+      "is_draft": false,
+      "last_completed_step": 4,
+      "updated_at": "2026-04-23 12:09:57.710052"
+    },
+    {
+      "id": 46,
+      "university": "uaeu",
+      "year_of_study": "1st Year",
+      "gpa": 3,
+      "major": "CS",
+      "current_rol": "Student",
+      "technical_skills": [
+        "Algorithms & Data Structures",
+        "Data Engineering"
+      ],
+      "soft_skills": [
+        "Critical Thinking",
+        "Presentation Skills"
+      ],
+      "certifications": [
+        "CCNA",
+        "Data Science Specialization"
+      ],
+      "study_budget": "50,000 - 100,000 AED",
+      "scholarship_needed": "No",
+      "expected_salary": "15,000 - 20,000 AED",
+      "timeline": "3 months",
+      "preferred_location": "Dubai",
+      "future_goals": null,
+      "personality_answers": {
+        "q1": 1,
+        "q2": 4,
+        "q3": 3,
+        "q4": 3,
+        "q5": 4,
+        "q6": 3,
+        "q7": 5
+      },
+      "created_at": "2026-04-23 00:15:15.804658",
+      "tools": [
+        "Collaboration Tools",
+        "Kubernetes"
+      ],
+      "preferred_field": "Cybersecurity",
+      "user_id": 21,
+      "is_draft": false,
+      "last_completed_step": 4,
+      "updated_at": "2026-04-23 12:09:57.710052"
+    },
+    {
+      "id": 47,
+      "university": "uaeu",
+      "year_of_study": "4th Year",
+      "gpa": 3,
+      "major": "CS",
+      "current_rol": "Student",
+      "technical_skills": [
+        "Generative AI",
+        "Cybersecurity",
+        "Artificial Intelligence"
+      ],
+      "soft_skills": [
+        "Customer Service"
+      ],
+      "certifications": [
+        "Deep Learning Specialization"
+      ],
+      "study_budget": "50,000 - 100,000 AED",
+      "scholarship_needed": "Yes",
+      "expected_salary": "10,000 - 15,000 AED",
+      "timeline": "6 months",
+      "preferred_location": "Sharjah",
+      "future_goals": null,
+      "personality_answers": {
+        "q1": 4,
+        "q2": 3,
+        "q3": 3,
+        "q4": 3,
+        "q5": 3,
+        "q6": 4,
+        "q7": 4
+      },
+      "created_at": "2026-04-23 12:34:55.135522",
+      "tools": [
+        "Microsoft 365"
+      ],
+      "preferred_field": "Artificial Intelligence",
+      "user_id": 22,
+      "is_draft": false,
+      "last_completed_step": 4,
+      "updated_at": "2026-04-23 12:57:25.285177"
+    },
+    {
+      "id": 52,
+      "university": "uaeu",
+      "year_of_study": "5th Year",
+      "gpa": 3,
+      "major": "CS",
+      "current_rol": "Student",
+      "technical_skills": [
+        "Data Mining"
+      ],
+      "soft_skills": [
+        "Client Management"
+      ],
+      "certifications": [
+        "Data Science Specialization"
+      ],
+      "study_budget": "100,000 - 200,000 AED",
+      "scholarship_needed": "Yes",
+      "expected_salary": "10,000 - 15,000 AED",
+      "timeline": "6 months",
+      "preferred_location": "Umm Al Quwain",
+      "future_goals": null,
+      "personality_answers": {
+        "q1": 4,
+        "q2": 5,
+        "q3": 3,
+        "q4": 5,
+        "q5": 3,
+        "q6": 3,
+        "q7": 3
+      },
+      "created_at": "2026-04-23 15:27:51.43948",
+      "tools": [
+        "Microsoft 365"
+      ],
+      "preferred_field": "Cybersecurity",
+      "user_id": 21,
+      "is_draft": true,
+      "last_completed_step": 4,
+      "updated_at": "2026-04-23 15:28:21.260594"
+    },
+    {
+      "id": 53,
+      "created_at": "2026-04-27T03:26:42.551Z",
+      "university": "UAEU",
+      "year_of_study": null,
+      "gpa": 3,
+      "major": "Computer Science",
+      "current_rol": "Student in a university",
+      "technical_skills": [
+        "Algorithms & Data Structures",
+        "Distributed Systems",
+        "UI/UX Design",
+        "Git"
+      ],
+      "soft_skills": [
+        "Critical Thinking",
+        "Self Learning"
+      ],
+      "tools": [
+        "MongoDB",
+        "Routers"
+      ],
+      "certifications": [
+        "Database Certification",
+        "Professional Development Courses"
+      ],
+      "study_budget": "50,000 - 100,000 AED",
+      "scholarship_needed": "No",
+      "expected_salary": "15,000 - 20,000 AED",
+      "timeline": "6 months",
+      "preferred_location": "Sharjah",
+      "preferred_field": "Cybersecurity",
+      "future_goals": null,
+      "personality_answers": {
+        "q1": 5,
+        "q2": 1,
+        "q3": 4,
+        "q4": 1,
+        "q5": 2,
+        "q6": 3,
+        "q7": 4
+      },
+      "user_id": 23,
+      "is_draft": false,
+      "last_completed_step": 4,
+      "updated_at": "2026-04-27T03:33:32.799Z"
+    },
+    {
+      "id": 54,
+      "created_at": "2026-04-27T03:44:52.294Z",
+      "university": "UAEU",
+      "year_of_study": null,
+      "gpa": 3,
+      "major": "Computer Science",
+      "current_rol": "Student in a university",
+      "technical_skills": [
+        "Algorithms & Data Structures",
+        "Distributed Systems",
+        "UI/UX Design",
+        "Git"
+      ],
+      "soft_skills": [
+        "Critical Thinking",
+        "Self Learning"
+      ],
+      "tools": [
+        "MongoDB",
+        "Routers"
+      ],
+      "certifications": [
+        "Database Certification",
+        "Professional Development Courses"
+      ],
+      "study_budget": "50,000 - 100,000 AED",
+      "scholarship_needed": "No",
+      "expected_salary": "15,000 - 20,000 AED",
+      "timeline": "6 months",
+      "preferred_location": "Sharjah",
+      "preferred_field": "Cybersecurity",
+      "future_goals": null,
+      "personality_answers": {
+        "q1": 5,
+        "q2": 1,
+        "q3": 4,
+        "q4": 1,
+        "q5": 2,
+        "q6": 3,
+        "q7": 4
+      },
+      "user_id": 23,
+      "is_draft": false,
+      "last_completed_step": 4,
+      "updated_at": "2026-04-27T03:45:00.847Z"
+    },
+    {
+      "id": 55,
+      "created_at": "2026-04-27T04:34:02.804Z",
+      "university": "UAEU",
+      "year_of_study": null,
+      "gpa": 3,
+      "major": "Computer Science",
+      "current_rol": "Student in a university",
+      "technical_skills": [
+        "Algorithms & Data Structures",
+        "Distributed Systems",
+        "UI/UX Design",
+        "Git"
+      ],
+      "soft_skills": [
+        "Critical Thinking",
+        "Self Learning"
+      ],
+      "tools": [
+        "MongoDB",
+        "Routers"
+      ],
+      "certifications": [
+        "Database Certification",
+        "Professional Development Courses"
+      ],
+      "study_budget": "50,000 - 100,000 AED",
+      "scholarship_needed": "No",
+      "expected_salary": "15,000 - 20,000 AED",
+      "timeline": "6 months",
+      "preferred_location": "Sharjah",
+      "preferred_field": "Cybersecurity",
+      "future_goals": null,
+      "personality_answers": {
+        "q1": 5,
+        "q2": 1,
+        "q3": 4,
+        "q4": 1,
+        "q5": 2,
+        "q6": 3,
+        "q7": 4
+      },
+      "user_id": 23,
+      "is_draft": false,
+      "last_completed_step": 4,
+      "updated_at": "2026-04-27T04:34:10.824Z"
+    },
+    {
+      "id": 56,
+      "created_at": "2026-04-27T07:03:46.204Z",
+      "university": "UAEU",
+      "year_of_study": null,
+      "gpa": 3,
+      "major": "Computer Science",
+      "current_rol": "Student in a university",
+      "technical_skills": [
+        "Algorithms & Data Structures",
+        "Distributed Systems",
+        "UI/UX Design",
+        "Git"
+      ],
+      "soft_skills": [
+        "Critical Thinking",
+        "Self Learning"
+      ],
+      "tools": [
+        "MongoDB",
+        "Routers"
+      ],
+      "certifications": [
+        "Database Certification",
+        "Professional Development Courses"
+      ],
+      "study_budget": "50,000 - 100,000 AED",
+      "scholarship_needed": "No",
+      "expected_salary": "15,000 - 20,000 AED",
+      "timeline": "6 months",
+      "preferred_location": "Sharjah",
+      "preferred_field": "Cybersecurity",
+      "future_goals": null,
+      "personality_answers": {
+        "q1": 5,
+        "q2": 1,
+        "q3": 4,
+        "q4": 1,
+        "q5": 2,
+        "q6": 3,
+        "q7": 4
+      },
+      "user_id": 23,
+      "is_draft": false,
+      "last_completed_step": 4,
+      "updated_at": "2026-04-27T07:03:59.377Z"
+    },
+    {
+      "id": 57,
+      "created_at": "2026-04-27T07:05:49.856Z",
+      "university": "UAEU",
+      "year_of_study": null,
+      "gpa": 3,
+      "major": "Computer Science",
+      "current_rol": "Student in a university",
+      "technical_skills": [
+        "Algorithms & Data Structures",
+        "UI/UX Design",
+        "Git",
+        "Generative AI",
+        "Predictive Analytics",
+        "Data Analysis"
+      ],
+      "soft_skills": [
+        "Critical Thinking",
+        "Self Learning"
+      ],
+      "tools": [
+        "MongoDB",
+        "Routers"
+      ],
+      "certifications": [
+        "Database Certification",
+        "Professional Development Courses"
+      ],
+      "study_budget": "50,000 - 100,000 AED",
+      "scholarship_needed": "No",
+      "expected_salary": "15,000 - 20,000 AED",
+      "timeline": "6 months",
+      "preferred_location": "Sharjah",
+      "preferred_field": "Cybersecurity",
+      "future_goals": null,
+      "personality_answers": {
+        "q1": 5,
+        "q2": 1,
+        "q3": 4,
+        "q4": 1,
+        "q5": 2,
+        "q6": 3,
+        "q7": 4
+      },
+      "user_id": 23,
+      "is_draft": false,
+      "last_completed_step": 4,
+      "updated_at": "2026-04-27T07:05:55.414Z"
+    },
+    {
+      "id": 58,
+      "created_at": "2026-04-27T07:17:29.794Z",
+      "university": "khalifa univeristy",
+      "year_of_study": "3rd Year",
+      "gpa": 3.5,
+      "major": "Computer engineering",
+      "current_rol": "Student ",
+      "technical_skills": [
+        "Algorithms & Data Structures",
+        "Object-Oriented Design",
+        "Software Development",
+        "Software Testing",
+        "System Design"
+      ],
+      "soft_skills": [
+        "Adaptability",
+        "Communication",
+        "Problem Solving",
+        "Teamwork"
+      ],
+      "tools": [
+        "Collaboration Tools",
+        "Git"
+      ],
+      "certifications": [
+        "Java Certification",
+        "Python Certification"
+      ],
+      "study_budget": "100,000 - 200,000 AED",
+      "scholarship_needed": "Maybe",
+      "expected_salary": "10,000 - 15,000 AED",
+      "timeline": "6 months",
+      "preferred_location": "Abu Dhabi",
+      "preferred_field": "Software Engineering",
+      "future_goals": null,
+      "personality_answers": {
+        "q1": 4,
+        "q2": 4,
+        "q3": 5,
+        "q4": 5,
+        "q5": 4,
+        "q6": 4,
+        "q7": 4
+      },
+      "user_id": 23,
+      "is_draft": false,
+      "last_completed_step": 4,
+      "updated_at": "2026-04-27T07:30:07.738Z"
+    },
+    {
+      "id": 59,
+      "created_at": "2026-04-27T07:42:07.603Z",
+      "university": "khalifa univeristy",
+      "year_of_study": "3rd Year",
+      "gpa": 3.5,
+      "major": "Computer engineering",
+      "current_rol": "Student ",
+      "technical_skills": [
+        "Algorithms & Data Structures",
+        "Object-Oriented Design",
+        "Software Development",
+        "Software Testing",
+        "System Design"
+      ],
+      "soft_skills": [
+        "Adaptability",
+        "Communication",
+        "Problem Solving",
+        "Teamwork"
+      ],
+      "tools": [
+        "Collaboration Tools",
+        "Git"
+      ],
+      "certifications": [
+        "Java Certification",
+        "Python Certification"
+      ],
+      "study_budget": "100,000 - 200,000 AED",
+      "scholarship_needed": "Maybe",
+      "expected_salary": "10,000 - 15,000 AED",
+      "timeline": "6 months",
+      "preferred_location": "Abu Dhabi",
+      "preferred_field": "Software Engineering",
+      "future_goals": null,
+      "personality_answers": {
+        "q1": 4,
+        "q2": 4,
+        "q3": 5,
+        "q4": 5,
+        "q5": 4,
+        "q6": 4,
+        "q7": 4
+      },
+      "user_id": 23,
+      "is_draft": false,
+      "last_completed_step": 4,
+      "updated_at": "2026-04-27T07:42:57.430Z"
+    },
+    {
+      "id": 60,
+      "created_at": "2026-04-27T07:47:36.297Z",
+      "university": "khalifa univeristy",
+      "year_of_study": "3rd Year",
+      "gpa": 3.5,
+      "major": "Computer engineering",
+      "current_rol": "Student ",
+      "technical_skills": [
+        "Algorithms & Data Structures",
+        "Object-Oriented Design",
+        "Software Development",
+        "Software Testing",
+        "System Design"
+      ],
+      "soft_skills": [
+        "Adaptability",
+        "Communication",
+        "Problem Solving",
+        "Teamwork"
+      ],
+      "tools": [
+        "Collaboration Tools",
+        "Git"
+      ],
+      "certifications": [
+        "Java Certification",
+        "Python Certification"
+      ],
+      "study_budget": "100,000 - 200,000 AED",
+      "scholarship_needed": "Maybe",
+      "expected_salary": "10,000 - 15,000 AED",
+      "timeline": "6 months",
+      "preferred_location": "Abu Dhabi",
+      "preferred_field": "Software Engineering",
+      "future_goals": null,
+      "personality_answers": {
+        "q1": 4,
+        "q2": 4,
+        "q3": 5,
+        "q4": 5,
+        "q5": 4,
+        "q6": 4,
+        "q7": 4
+      },
+      "user_id": 23,
+      "is_draft": false,
+      "last_completed_step": 4,
+      "updated_at": "2026-04-27T07:49:00.381Z"
+    },
+    {
+      "id": 61,
+      "created_at": "2026-04-27T07:55:40.052Z",
+      "university": "khalifa univeristy",
+      "year_of_study": "3rd Year",
+      "gpa": 3.5,
+      "major": "Computer engineering",
+      "current_rol": "Student ",
+      "technical_skills": [
+        "Algorithms & Data Structures",
+        "Object-Oriented Design",
+        "Software Development",
+        "Software Testing",
+        "System Design"
+      ],
+      "soft_skills": [
+        "Adaptability",
+        "Communication",
+        "Problem Solving",
+        "Teamwork"
+      ],
+      "tools": [
+        "Collaboration Tools",
+        "Git"
+      ],
+      "certifications": [
+        "Java Certification",
+        "Python Certification"
+      ],
+      "study_budget": "100,000 - 200,000 AED",
+      "scholarship_needed": "Maybe",
+      "expected_salary": "10,000 - 15,000 AED",
+      "timeline": "6 months",
+      "preferred_location": "Abu Dhabi",
+      "preferred_field": "Software Engineering",
+      "future_goals": null,
+      "personality_answers": {
+        "q1": 4,
+        "q2": 4,
+        "q3": 5,
+        "q4": 5,
+        "q5": 4,
+        "q6": 4,
+        "q7": 4
+      },
+      "user_id": 23,
+      "is_draft": false,
+      "last_completed_step": 4,
+      "updated_at": "2026-04-27T07:55:46.017Z"
+    },
+    {
+      "id": 62,
+      "created_at": "2026-04-27T08:22:40.686Z",
+      "university": "khalifa univeristy",
+      "year_of_study": "3rd Year",
+      "gpa": 3.5,
+      "major": "Computer engineering",
+      "current_rol": "Student ",
+      "technical_skills": [
+        "Algorithms & Data Structures",
+        "Object-Oriented Design",
+        "Software Development",
+        "Software Testing",
+        "System Design"
+      ],
+      "soft_skills": [
+        "Adaptability",
+        "Communication",
+        "Problem Solving",
+        "Teamwork"
+      ],
+      "tools": [
+        "Collaboration Tools",
+        "Git"
+      ],
+      "certifications": [
+        "Java Certification",
+        "Python Certification"
+      ],
+      "study_budget": "100,000 - 200,000 AED",
+      "scholarship_needed": "Maybe",
+      "expected_salary": "10,000 - 15,000 AED",
+      "timeline": "6 months",
+      "preferred_location": "Abu Dhabi",
+      "preferred_field": "Software Engineering",
+      "future_goals": null,
+      "personality_answers": {
+        "q1": 4,
+        "q2": 4,
+        "q3": 5,
+        "q4": 5,
+        "q5": 4,
+        "q6": 4,
+        "q7": 4
+      },
+      "user_id": 23,
+      "is_draft": false,
+      "last_completed_step": 4,
+      "updated_at": "2026-04-27T08:22:50.122Z"
+    },
+    {
+      "id": 63,
+      "created_at": "2026-04-27T08:45:41.092Z",
+      "university": "khalifa",
+      "year_of_study": null,
+      "gpa": 3.6,
+      "major": "Computer engineering",
+      "current_rol": "student",
+      "technical_skills": [
+        "Algorithms & Data Structures",
+        "Machine Learning",
+        "Software Testing"
+      ],
+      "soft_skills": [
+        "Teamwork",
+        "Communication",
+        "Critical Thinking"
+      ],
+      "tools": [
+        "Python",
+        "PyTorch"
+      ],
+      "certifications": [
+        "Python Certification"
+      ],
+      "study_budget": "50,000 - 100,000 AED",
+      "scholarship_needed": "Maybe",
+      "expected_salary": "10,000 - 15,000 AED",
+      "timeline": "6 months",
+      "preferred_location": "Abu Dhabi",
+      "preferred_field": "Software Engineering",
+      "future_goals": null,
+      "personality_answers": {
+        "q1": 5,
+        "q2": 5,
+        "q3": 4,
+        "q4": 4,
+        "q5": 4,
+        "q6": 4,
+        "q7": 5
+      },
+      "user_id": 24,
+      "is_draft": false,
+      "last_completed_step": 4,
+      "updated_at": "2026-04-27T09:06:02.497Z"
+    },
+    {
+      "id": 64,
+      "created_at": "2026-04-27T09:19:57.611Z",
+      "university": "khalifa",
+      "year_of_study": null,
+      "gpa": 3.6,
+      "major": "Computer engineering",
+      "current_rol": "student",
+      "technical_skills": [
+        "Algorithms & Data Structures",
+        "Machine Learning",
+        "Software Testing"
+      ],
+      "soft_skills": [
+        "Teamwork",
+        "Communication",
+        "Critical Thinking"
+      ],
+      "tools": [
+        "Python",
+        "PyTorch"
+      ],
+      "certifications": [
+        "Python Certification"
+      ],
+      "study_budget": "50,000 - 100,000 AED",
+      "scholarship_needed": "Maybe",
+      "expected_salary": "10,000 - 15,000 AED",
+      "timeline": "6 months",
+      "preferred_location": "Abu Dhabi",
+      "preferred_field": "Software Engineering",
+      "future_goals": null,
+      "personality_answers": {
+        "q1": 5,
+        "q2": 5,
+        "q3": 4,
+        "q4": 4,
+        "q5": 4,
+        "q6": 4,
+        "q7": 5
+      },
+      "user_id": 24,
+      "is_draft": false,
+      "last_completed_step": 4,
+      "updated_at": "2026-04-27T09:20:06.002Z"
+    },
+    {
+      "id": 65,
+      "created_at": "2026-04-27T09:26:58.224Z",
+      "university": "khalifa",
+      "year_of_study": null,
+      "gpa": 3.6,
+      "major": "Computer engineering",
+      "current_rol": "student",
+      "technical_skills": [
+        "Algorithms & Data Structures",
+        "Machine Learning",
+        "Software Testing"
+      ],
+      "soft_skills": [
+        "Teamwork",
+        "Communication",
+        "Critical Thinking"
+      ],
+      "tools": [
+        "Python",
+        "PyTorch"
+      ],
+      "certifications": [
+        "Python Certification"
+      ],
+      "study_budget": "50,000 - 100,000 AED",
+      "scholarship_needed": "Maybe",
+      "expected_salary": "10,000 - 15,000 AED",
+      "timeline": "6 months",
+      "preferred_location": "Abu Dhabi",
+      "preferred_field": "Software Engineering",
+      "future_goals": null,
+      "personality_answers": {
+        "q1": 5,
+        "q2": 5,
+        "q3": 4,
+        "q4": 4,
+        "q5": 4,
+        "q6": 4,
+        "q7": 5
+      },
+      "user_id": 24,
+      "is_draft": false,
+      "last_completed_step": 4,
+      "updated_at": "2026-04-27T09:28:03.039Z"
+    },
+    {
+      "id": 66,
+      "created_at": "2026-04-27T09:47:16.554Z",
+      "university": "khalifa",
+      "year_of_study": null,
+      "gpa": 3.6,
+      "major": "Computer engineering",
+      "current_rol": "student",
+      "technical_skills": [
+        "Algorithms & Data Structures",
+        "Machine Learning",
+        "Software Testing"
+      ],
+      "soft_skills": [
+        "Teamwork",
+        "Communication",
+        "Critical Thinking"
+      ],
+      "tools": [
+        "Python",
+        "PyTorch"
+      ],
+      "certifications": [
+        "Python Certification"
+      ],
+      "study_budget": "50,000 - 100,000 AED",
+      "scholarship_needed": "Maybe",
+      "expected_salary": "10,000 - 15,000 AED",
+      "timeline": "6 months",
+      "preferred_location": "Abu Dhabi",
+      "preferred_field": "Software Engineering",
+      "future_goals": null,
+      "personality_answers": {
+        "q1": 5,
+        "q2": 5,
+        "q3": 4,
+        "q4": 4,
+        "q5": 4,
+        "q6": 4,
+        "q7": 5
+      },
+      "user_id": 24,
+      "is_draft": false,
+      "last_completed_step": 4,
+      "updated_at": "2026-04-27T09:47:24.880Z"
+    },
+    {
+      "id": 67,
+      "created_at": "2026-04-27T09:54:57.919Z",
+      "university": "khalifa",
+      "year_of_study": null,
+      "gpa": 3.6,
+      "major": "Computer engineering",
+      "current_rol": "student",
+      "technical_skills": [
+        "Algorithms & Data Structures",
+        "Machine Learning",
+        "Software Testing"
+      ],
+      "soft_skills": [
+        "Teamwork",
+        "Communication",
+        "Critical Thinking"
+      ],
+      "tools": [
+        "Python",
+        "PyTorch"
+      ],
+      "certifications": [
+        "Python Certification"
+      ],
+      "study_budget": "50,000 - 100,000 AED",
+      "scholarship_needed": "Maybe",
+      "expected_salary": "10,000 - 15,000 AED",
+      "timeline": "6 months",
+      "preferred_location": "Abu Dhabi",
+      "preferred_field": "Software Engineering",
+      "future_goals": null,
+      "personality_answers": {
+        "q1": 5,
+        "q2": 5,
+        "q3": 4,
+        "q4": 4,
+        "q5": 4,
+        "q6": 4,
+        "q7": 5
+      },
+      "user_id": 24,
+      "is_draft": false,
+      "last_completed_step": 4,
+      "updated_at": "2026-04-27T09:56:25.173Z"
+    },
+    {
+      "id": 68,
+      "created_at": "2026-04-27T10:07:30.391Z",
+      "university": "khalifa",
+      "year_of_study": null,
+      "gpa": 3.6,
+      "major": "Computer engineering",
+      "current_rol": "student",
+      "technical_skills": [
+        "Algorithms & Data Structures",
+        "Machine Learning",
+        "Software Testing"
+      ],
+      "soft_skills": [
+        "Teamwork",
+        "Communication",
+        "Critical Thinking"
+      ],
+      "tools": [
+        "Python",
+        "PyTorch"
+      ],
+      "certifications": [
+        "Python Certification"
+      ],
+      "study_budget": "50,000 - 100,000 AED",
+      "scholarship_needed": "Maybe",
+      "expected_salary": "10,000 - 15,000 AED",
+      "timeline": "6 months",
+      "preferred_location": "Abu Dhabi",
+      "preferred_field": "Software Engineering",
+      "future_goals": null,
+      "personality_answers": {
+        "q1": 5,
+        "q2": 5,
+        "q3": 4,
+        "q4": 4,
+        "q5": 4,
+        "q6": 4,
+        "q7": 5
+      },
+      "user_id": 24,
+      "is_draft": false,
+      "last_completed_step": 4,
+      "updated_at": "2026-04-27T10:08:30.867Z"
+    }
+  ],
+  "saved_roadmaps": [
+    {
+      "id": 1,
+      "user_id": 22,
+      "profile_id": 48,
+      "roadmap_type": "career",
+      "title": "Junior AI Engineer",
+      "target_name": "Junior AI Engineer\\t",
+      "roadmap_data": {
+        "ok": true,
+        "selectedJob": {
+          "id": 11,
+          "city": "UAE",
+          "field": "Artificial Intelligence",
+          "title": "Junior AI Engineer\\t",
+          "tools": [
+            "AI Tools",
+            "Data Tools",
+            "Microsoft Office",
+            "Collaboration Tools"
+          ],
+          "job_link": "https://www.linkedin.com/jobs/search?keywords=Artificial%20Intelligence%20%28AI%29&location=United%20Arab%20Emirates&geoId=104305776&trk=public_jobs_jobs-search-bar_search-submit&position=1&pageNum=0",
+          "outcomes": "Ability to learn quickly, adapt to different roles, and contribute to digital transformation projects.",
+          "max_salary": 15000,
+          "min_salary": 10000,
+          "description": "Assists in developing and implementing AI and machine learning models under guidance to support data-driven solutions.",
+          "entry_level": true,
+          "soft_skills": [
+            "Communication",
+            "Teamwork",
+            "Problem Solving",
+            "Analytical Thinking",
+            "Adaptability",
+            "Self Learning"
+          ],
+          "demand_index": "High",
+          "certification": [
+            "AI Certification",
+            "Data Analytics Certification",
+            "Professional Development Courses"
+          ],
+          "degree_required": "Bachelor's degree in Computer Science, AI, or related field",
+          "experience_level": "0-2 years",
+          "technical_skills": [
+            "Artificial Intelligence",
+            "Data Analysis",
+            "Digital Transformation"
+          ]
+        },
+        "careerRoadmap": {
+          "steps": [
+            {
+              "phase": "Skill Enhancement",
+              "title": "Deepen AI Engineering Skills",
+              "actions": [
+                "Enroll in IBM AI Engineering Professional Certificate on Coursera",
+                "Dedicate consistent weekly hours to complete hands-on labs and projects",
+                "Focus on learning TensorFlow, PyTorch, NLP, computer vision, and model evaluation aspects",
+                "Apply knowledge by experimenting with datasets and creating small models"
+              ],
+              "courses": [
+                {
+                  "link": "https://www.coursera.org/professional-certificates/ai-engineer",
+                  "title": "IBM AI Engineering Professional Certificate",
+                  "reason": "Covers essential AI engineering tools and practical skills required by Junior AI Engineer roles.",
+                  "provider": "Coursera"
+                }
+              ],
+              "details": "Expand your AI and machine learning expertise by completing an industry-recognized AI engineering professional certificate to cover practical tools and model deployment relevant for Junior AI Engineer roles.",
+              "recommendedResources": [
+                "IBM AI Engineering Professional Certificate"
+              ]
+            },
+            {
+              "phase": "Practical Experience",
+              "title": "Build AI Projects for Portfolio",
+              "actions": [
+                "Design and implement 2-3 projects using frameworks learned in your courses",
+                "Include projects on generative AI and NLP to align with your current expertise",
+                "Document your projects on GitHub with clear readme files and deployment demos",
+                "Use collaboration tools to simulate team work and code sharing"
+              ],
+              "courses": [],
+              "details": "Develop and deploy AI projects demonstrating machine learning models, generative AI, and data analysis skills to showcase your capabilities and experience to potential employers.",
+              "recommendedResources": [
+                "Portfolio project using machine learning",
+                "Portfolio project using generative AI"
+              ]
+            },
+            {
+              "phase": "Soft Skills & Tools",
+              "title": "Enhance Communication and Collaboration",
+              "actions": [
+                "Practice explaining your AI projects clearly in writing and verbally",
+                "Use Microsoft Office to prepare professional presentations and documentation",
+                "Engage with peers in study groups or online communities to improve teamwork",
+                "Learn to use collaboration tools like version control and shared workspace platforms"
+              ],
+              "courses": [
+                {
+                  "link": "https://www.coursera.org/specializations/deep-learning",
+                  "title": "Deep Learning Specialization",
+                  "reason": "Includes essential soft skills training such as communication, teamwork, and problem solving.",
+                  "provider": "Coursera"
+                }
+              ],
+              "details": "Improve communication, teamwork, and problem-solving skills vital for AI engineering roles by applying relevant strategies and tools in project work and interactions.",
+              "recommendedResources": [
+                "Microsoft Office tutorials",
+                "Online collaboration tools tutorials"
+              ]
+            },
+            {
+              "phase": "Certification Focus",
+              "title": "Complete AI and Data Analytics Certifications",
+              "actions": [
+                "Finish the IBM AI Engineering Professional Certificate if not done",
+                "Consider starting any additional data analytics certifications relevant to the job",
+                "Highlight your Deep Learning Specialization certification on your CV",
+                "Download and prepare certification documents for job applications"
+              ],
+              "courses": [
+                {
+                  "link": "https://www.coursera.org/professional-certificates/ai-engineer",
+                  "title": "IBM AI Engineering Professional Certificate",
+                  "reason": "Job requires recognized AI certifications, and this is a current relevant credential.",
+                  "provider": "Coursera"
+                }
+              ],
+              "details": "Obtain industry-recognized certifications aligned with job requirements to demonstrate your validated skills in AI and data analysis.",
+              "recommendedResources": [
+                "AI Certification",
+                "Data Analytics Certification"
+              ]
+            },
+            {
+              "phase": "Job Preparation",
+              "title": "Prepare for Job Market & Applications",
+              "actions": [
+                "Create a clear, focused CV emphasizing AI skills and projects",
+                "Write customized cover letters for each application",
+                "Update LinkedIn profile to reflect skills, certifications, and projects",
+                "Practice answering common AI interview questions and technical challenges"
+              ],
+              "courses": [],
+              "details": "Tailor your CV, cover letter, and online profiles to highlight relevant skills and projects, and prepare for interviews specific to Junior AI Engineer roles.",
+              "recommendedResources": [
+                "Junior AI Engineer job listings",
+                "Interview preparation guides for AI roles"
+              ]
+            },
+            {
+              "phase": "Networking & Application",
+              "title": "Apply and Network Actively",
+              "actions": [
+                "Apply to multiple Junior AI Engineer jobs on platforms like LinkedIn",
+                "Join local AI and tech groups or online communities related to AI in UAE",
+                "Attend webinars or virtual AI events to connect with professionals",
+                "Reach out to alumni or professionals for informational interviews or referrals"
+              ],
+              "courses": [],
+              "details": "Apply to Junior AI Engineer positions in the UAE with a focus on Sharjah, and actively network in AI communities to increase your chances and gain industry insight.",
+              "recommendedResources": [
+                "LinkedIn job portal",
+                "Local AI meetups and online communities"
+              ]
+            }
+          ],
+          "jobTitle": "Junior AI Engineer",
+          "explanation": "A practical step-by-step plan for a 4th year CS student with foundational AI knowledge to secure a Junior AI Engineer role in Sharjah within 6 months by enhancing AI engineering skills, applying them in projects, and preparing for job applications.",
+          "overallDuration": "6 months"
+        },
+        "relatedCourses": [
+          {
+            "id": 38,
+            "field": "AI / Machine Learning",
+            "level": "Intermediate",
+            "price": "Subscription (Coursera Monthly)",
+            "title": "IBM AI Engineering Professional Certificate",
+            "skills": [
+              "machine learning",
+              "deep learning",
+              "neural networks",
+              "tensorflow",
+              "pytorch",
+              "computer vision",
+              "nlp",
+              "generative ai",
+              "model evaluation"
+            ],
+            "duration": "6 months                        ",
+            "provider": "Coursera",
+            "course_link": "https://www.coursera.org/professional-certificates/ai-engineer"
+          },
+          {
+            "id": 39,
+            "field": "Business / Personal Development",
+            "level": "Intermediate",
+            "price": "Subscription (Coursera Monthly)",
+            "title": "Deep Learning Specialization",
+            "skills": [
+              "communication",
+              "project management",
+              "time management",
+              "leadership",
+              "problem solving",
+              "business writing",
+              "negotiation",
+              "critical thinking",
+              "teamwork"
+            ],
+            "duration": "3 months",
+            "provider": "Coursera",
+            "course_link": "\\nhttps://www.coursera.org/specializations/deep-learning\\n"
+          },
+          {
+            "id": 40,
+            "field": "AI / Machine Learning",
+            "level": "Beginner to Intermediate",
+            "price": "94.99 USD",
+            "title": "Machine Learning A-Z?: AI, Python & R",
+            "skills": [
+              "machine learning",
+              "data science",
+              "python",
+              "r programming",
+              "data preprocessing",
+              "regression",
+              "classification",
+              "clustering",
+              "model evaluation",
+              "reinforcement learning"
+            ],
+            "duration": "42h 44m ",
+            "provider": "Udemy",
+            "course_link": "https://www.udemy.com/course/machinelearning/\\n"
+          },
+          {
+            "id": 41,
+            "field": "AI / Machine Learning",
+            "level": "Intermediate",
+            "price": "64.99 USD",
+            "title": "Complete Generative AI Course With Langchain and Huggingface",
+            "skills": [
+              "generative ai",
+              "langchain",
+              "hugging face",
+              "llms",
+              "nlp",
+              "rag pipelines",
+              "chatbot development",
+              "model deployment",
+              "prompt engineering",
+              "vector databases"
+            ],
+            "duration": "57h 37m",
+            "provider": "Udemy",
+            "course_link": "https://www.udemy.com/course/complete-generative-ai-course-with-langchain-and-huggingface/"
+          }
+        ]
+      },
+      "created_at": "2026-04-23 14:17:42.423607"
+    },
+    {
+      "id": 2,
+      "user_id": 24,
+      "profile_id": 68,
+      "roadmap_type": "career",
+      "title": "Junior Software Developer",
+      "target_name": "Junior Software Developer",
+      "roadmap_data": {
+        "ok": true,
+        "selectedJob": {
+          "id": 17,
+          "title": "Junior Software Developer",
+          "field": "Software Engineering",
+          "city": "UAE",
+          "min_salary": 6000,
+          "max_salary": 10000,
+          "demand_index": "Medium",
+          "experience_level": "0-2 years",
+          "entry_level": true,
+          "technical_skills": [
+            "Algorithms & Data Structures",
+            "Software Testing",
+            "Software Development",
+            "System Design",
+            "Object-Oriented Design"
+          ],
+          "soft_skills": [
+            "Communication",
+            "Teamwork",
+            "Problem Solving",
+            "Adaptability"
+          ],
+          "tools": [
+            "Git",
+            "Collaboration Tools"
+          ],
+          "certification": [
+            "Professional Development Courses",
+            "Java Certification",
+            "Python Certification"
+          ],
+          "degree_required": "Computer Science / Software Engineering",
+          "description": "Assists in developing, testing, debugging, and maintaining web applications while collaborating with development teams.",
+          "outcomes": "Ability to develop applications, debug issues, collaborate with teams, and follow coding standards.",
+          "job_link": "https://www.linkedin.com/jobs/search/?currentJobId=4383756885&f_E=1%2C2&geoId=104305776&keywords=computer%20science&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&spellCorrectionEnabled=true"
+        },
+        "relatedCourses": [],
+        "careerRoadmap": {
+          "jobTitle": "Junior Software Developer",
+          "explanation": "A practical roadmap to move toward Junior Software Developer using the student's current background, the job requirements, and the linked course records.",
+          "overallDuration": "6 months",
+          "steps": [
+            {
+              "phase": "Target Alignment",
+              "title": "Confirm the role target",
+              "details": "Junior Software Developer is stored in the database as a Software Engineering role in UAE with an expected salary range of 6,000-10,000 AED and an experience target of 0-2 years. Start by comparing your current profile, timeline, and preferred field against the recorded role requirements such as Algorithms & Data Structures, Software Testing, and Software Development, so the rest of the roadmap stays tied to this exact backend record rather than generic advice.",
+              "duration": "1-2 weeks",
+              "actions": [
+                "List the top 3 skills this role requires: Algorithms & Data Structures, Software Testing, Software Development.",
+                "Write down what you already have and what is still missing.",
+                "Set a weekly study plan that fits your 6 months."
+              ],
+              "recommendedResources": [
+                {
+                  "title": "Junior Software Developer job listing",
+                  "link": "https://www.linkedin.com/jobs/search/?currentJobId=4383756885&f_E=1%2C2&geoId=104305776&keywords=computer%20science&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&spellCorrectionEnabled=true",
+                  "note": "Original linked role"
+                },
+                {
+                  "title": "Junior Software Developer job listing",
+                  "link": "https://www.linkedin.com/jobs/search/?currentJobId=4383756885&f_E=1%2C2&geoId=104305776&keywords=computer%20science&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&spellCorrectionEnabled=true",
+                  "note": "Use this to review role expectations"
+                },
+                {
+                  "title": "Software Engineering skills search",
+                  "link": "https://www.google.com/search?q=Software%20Engineering%20roadmap%20skills",
+                  "note": "Find extra role preparation ideas"
+                }
+              ],
+              "courses": []
+            },
+            {
+              "phase": "Core Skills",
+              "title": "Strengthen the technical base",
+              "details": "The selected job record highlights Algorithms & Data Structures, Software Testing, and Software Development as key technical expectations, and it also lists tools such as Git and Collaboration Tools. Use this step to close the highest-value gaps first, because your later portfolio, interviews, and applications will look much stronger when they clearly connect to the exact database skills attached to Junior Software Developer.",
+              "duration": "2-3 weeks",
+              "actions": [
+                "Focus on Algorithms & Data Structures with guided practice.",
+                "Add one structured study block for Software Testing each week.",
+                "Practice using Git in small exercises."
+              ],
+              "recommendedResources": [],
+              "courses": []
+            },
+            {
+              "phase": "Projects",
+              "title": "Build proof through projects",
+              "details": "Your portfolio should demonstrate work that looks relevant to the role description and outcomes saved for Junior Software Developer. Since the database connects this job to related courses and to a field of Software Engineering, build projects that make those technical skills visible in practice, especially around Algorithms & Data Structures, Software Testing, and Software Development. This turns the backend record into concrete evidence recruiters can understand quickly.",
+              "duration": "3-4 weeks",
+              "actions": [
+                "Build 1 project focused on Algorithms & Data Structures.",
+                "Document your work clearly on GitHub or in a portfolio file.",
+                "Add measurable outcomes, screenshots, and a short reflection for each project."
+              ],
+              "recommendedResources": [
+                {
+                  "title": "Software Engineering portfolio ideas",
+                  "link": "https://www.google.com/search?q=Software%20Engineering%20portfolio%20project%20examples",
+                  "note": "Project inspiration"
+                }
+              ],
+              "courses": []
+            },
+            {
+              "phase": "Readiness",
+              "title": "Prepare tools and credentials",
+              "details": "Translate your preparation into application-ready proof using the same language the job record uses. If the database lists soft skills like Communication, Teamwork, and Problem Solving or certifications such as Professional Development Courses and Java Certification, reflect those clearly in your CV, LinkedIn profile, and project write-ups so your materials mirror the actual stored requirements for this target role.",
+              "duration": "1-2 months",
+              "actions": [
+                "Update your CV to highlight technical skills, tools, and project outcomes.",
+                "Add certifications or course completions that match this role.",
+                "Prepare short explanations for each project and skill on your resume."
+              ],
+              "recommendedResources": [
+                {
+                  "title": "Role-focused CV checklist",
+                  "link": "https://www.google.com/search?q=Junior%20Software%20Developer%20resume%20checklist",
+                  "note": "CV guidance"
+                },
+                {
+                  "title": "LinkedIn profile guide",
+                  "link": "https://www.google.com/search?q=LinkedIn%20profile%20tech%20student%20guide",
+                  "note": "Profile prep"
+                }
+              ],
+              "courses": []
+            },
+            {
+              "phase": "Interview Prep",
+              "title": "Practice for selection rounds",
+              "details": "Interview preparation should connect your profile directly to the backend job record: the field, experience level, tools, and skill expectations. Practice explaining how your major, projects, and selected courses prepare you for Junior Software Developer, and be ready to speak about both the technical expectations (Algorithms & Data Structures, Software Testing, and Software Development) and the soft-skill expectations (Communication, Teamwork, and Problem Solving).",
+              "duration": "1 month",
+              "actions": [
+                "Practice explaining how your background connects to Junior Software Developer.",
+                "Review common technical interview questions for the role.",
+                "Run at least 2 mock interviews with a friend or mentor."
+              ],
+              "recommendedResources": [
+                {
+                  "title": "Junior Software Developer interview questions",
+                  "link": "https://www.google.com/search?q=Junior%20Software%20Developer%20interview%20questions",
+                  "note": "Interview practice"
+                },
+                {
+                  "title": "Mock interview checklist",
+                  "link": "https://www.google.com/search?q=mock%20interview%20checklist%20tech%20role",
+                  "note": "Preparation guide"
+                }
+              ],
+              "courses": []
+            },
+            {
+              "phase": "Applications",
+              "title": "Apply and iterate",
+              "details": "Apply strategically to roles that resemble this stored job record in field, city, and level. Because the selected record already includes a job link and location context, use it as your benchmark while you track responses, notice repeated employer expectations, and refine your CV or portfolio. The goal is not only to send applications, but to steadily align your profile more closely with the backend role data you chose.",
+              "duration": "2-4 weeks",
+              "actions": [
+                "Apply to entry-level Junior Software Developer roles in Abu Dhabi.",
+                "Track every application in a simple spreadsheet.",
+                "Refine your portfolio and CV after each interview cycle."
+              ],
+              "recommendedResources": [
+                {
+                  "title": "Application tracker template",
+                  "link": "https://www.google.com/search?q=job%20application%20tracker%20template",
+                  "note": "Track progress"
+                },
+                {
+                  "title": "Junior Software Developer jobs in UAE",
+                  "link": "https://www.linkedin.com/jobs/search/?currentJobId=4383756885&f_E=1%2C2&geoId=104305776&keywords=computer%20science&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&spellCorrectionEnabled=true",
+                  "note": "Live job search"
+                }
+              ],
+              "courses": []
+            }
+          ]
+        }
+      },
+      "created_at": "2026-04-27T10:20:11.293Z"
+    }
+  ],
+  "programs": [
+    {
+      "id": 1,
+      "program_name": "Master of Science in Machine Learning",
+      "university": "Mohamed bin Zayed University of Artificial Intelligence",
+      "city": "Abu Dhabi",
+      "field": "Artificial Intelligence",
+      "specialization": "Machine Learning",
+      "minimum_gpa": 3,
+      "english_requirement": "TOEFL iBT 90, IELTS Academic 6.5, or EmSAT English 1550.",
+      "tuition_fee": "100% tuition coverage (full scholarship for admitted full-time students)",
+      "duration": "4 semesters",
+      "suitable_backgrounds": "Computer Science; Computer Engineering; Electrical Engineering; Mathematics; Physics; Related STEM discipline",
+      "education_skills": [
+        "Linear Algebra",
+        "Probability & Statistics",
+        "Research Skills"
+      ],
+      "technical_skills": [
+        "Python",
+        "Machine Learning",
+        "Data Analysis",
+        "Git"
+      ],
+      "soft_skills": [
+        "Problem Solving"
+      ],
+      "skills_gained": [
+        "deep learning",
+        "model evaluation",
+        "optimization",
+        "research methods",
+        "supervised learning"
+      ],
+      "career_outcomes": "Machine Learning Engineer; AI Engineer; Data Scientist; Research Engineer",
+      "required_documents": "Online application; CV; Bachelor transcript and degree certificate or expected graduation letter; Two referee recommendations for MSc; Statement of Purpose; English proficiency certificate; Passport copy; Photo"
+    },
+    {
+      "id": 2,
+      "program_name": "Master of Science in Computer Vision",
+      "university": "Mohamed bin Zayed University of Artificial Intelligence",
+      "city": "Abu Dhabi",
+      "field": "Artificial Intelligence",
+      "specialization": "Computer Vision",
+      "minimum_gpa": 3,
+      "english_requirement": "TOEFL iBT 90, IELTS Academic 6.5, or EmSAT English 1550.",
+      "tuition_fee": "100% tuition coverage (full scholarship for admitted full-time students)",
+      "duration": "4 semesters",
+      "suitable_backgrounds": "Computer Science; Computer Engineering; Electrical Engineering; Mathematics; Robotics; Related STEM discipline",
+      "education_skills": [
+        "Linear Algebra",
+        "Research Skills"
+      ],
+      "technical_skills": [
+        "Python",
+        "Deep Learning",
+        "Computer Vision",
+        "Machine Learning"
+      ],
+      "soft_skills": [
+        "Problem Solving"
+      ],
+      "skills_gained": [
+        "object detection",
+        "perception systems",
+        "segmentation",
+        "vision research",
+        "visual recognition"
+      ],
+      "career_outcomes": "Computer Vision Engineer; Perception Engineer; AI Research Engineer; Robotics Vision Engineer",
+      "required_documents": "Online application; CV; Bachelor transcript and degree certificate or expected graduation letter; Two referee recommendations for MSc; Statement of Purpose; English proficiency certificate; Passport copy; Photo"
+    },
+    {
+      "id": 3,
+      "program_name": "Master of Science in Natural Language Processing",
+      "university": "Mohamed bin Zayed University of Artificial Intelligence",
+      "city": "Abu Dhabi",
+      "field": "Artificial Intelligence",
+      "specialization": "Natural Language Processing",
+      "minimum_gpa": 3,
+      "english_requirement": "TOEFL iBT 90, IELTS Academic 6.5, or EmSAT English 1550.",
+      "tuition_fee": "100% tuition coverage (full scholarship for admitted full-time students)",
+      "duration": "4 semesters",
+      "suitable_backgrounds": "Computer Science; Computer Engineering; Mathematics; Data Science; Related STEM discipline",
+      "education_skills": [
+        "Linear Algebra",
+        "Probability & Statistics",
+        "Research Skills"
+      ],
+      "technical_skills": [
+        "Python",
+        "Deep Learning",
+        "Natural Language Processing",
+        "Machine Learning"
+      ],
+      "soft_skills": [
+        "Problem Solving"
+      ],
+      "skills_gained": [
+        "dialog systems",
+        "language modeling",
+        "machine translation",
+        "summarization",
+        "text classification"
+      ],
+      "career_outcomes": "NLP Engineer; LLM Engineer; Conversational AI Engineer; Applied AI Researcher",
+      "required_documents": "Online application; CV; Bachelor transcript and degree certificate or expected graduation letter; Two referee recommendations for MSc; Statement of Purpose; English proficiency certificate; Passport copy; Photo"
+    },
+    {
+      "id": 4,
+      "program_name": "Master of Science in Robotics",
+      "university": "Mohamed bin Zayed University of Artificial Intelligence",
+      "city": "Abu Dhabi",
+      "field": "Artificial Intelligence",
+      "specialization": "Robotics",
+      "minimum_gpa": 3,
+      "english_requirement": "TOEFL iBT 90, IELTS Academic 6.5, or EmSAT English 1550.",
+      "tuition_fee": "100% tuition coverage (full scholarship for admitted full-time students)",
+      "duration": "4 semesters",
+      "suitable_backgrounds": "Robotics; Computer Engineering; Electrical Engineering; Mechanical Engineering; Computer Science; Mechatronics",
+      "education_skills": [
+        "Linear Algebra"
+      ],
+      "technical_skills": [
+        "Embedded Systems",
+        "Robotics",
+        "C++"
+      ],
+      "soft_skills": [
+        "Systems Thinking",
+        "Problem Solving"
+      ],
+      "skills_gained": [
+        "autonomous systems",
+        "embodied ai",
+        "robot perception",
+        "robotics research",
+        "system prototyping"
+      ],
+      "career_outcomes": "Robotics Engineer; Autonomous Systems Engineer; Perception and Controls Engineer; AI Robotics Researcher",
+      "required_documents": "Online application; CV; Bachelor transcript and degree certificate or expected graduation letter; Two referee recommendations for MSc; Statement of Purpose; English proficiency certificate; Passport copy; Photo"
+    },
+    {
+      "id": 5,
+      "program_name": "Master of Science in Statistics and Data Science",
+      "university": "Mohamed bin Zayed University of Artificial Intelligence",
+      "city": "Abu Dhabi",
+      "field": "Data Science",
+      "specialization": "Statistics and Data Science",
+      "minimum_gpa": 3,
+      "english_requirement": "TOEFL iBT 90, IELTS Academic 6.5, or EmSAT English 1550.",
+      "tuition_fee": "100% tuition coverage (full scholarship for admitted full-time students)",
+      "duration": "4 semesters",
+      "suitable_backgrounds": "Data Science; Computer Science; Mathematics; Statistics; Physics; Related STEM discipline",
+      "education_skills": [
+        "Probability & Statistics",
+        "Research Skills"
+      ],
+      "technical_skills": [
+        "Python",
+        "Database Management",
+        "Data Analysis",
+        "Data Visualization"
+      ],
+      "soft_skills": [
+        "Analytical Thinking"
+      ],
+      "skills_gained": [
+        "ai-ready analytics",
+        "data analysis",
+        "responsible data science",
+        "statistical modeling",
+        "uncertainty quantification"
+      ],
+      "career_outcomes": "Data Scientist; Applied Statistician; Quantitative Analyst; Machine Learning/Data Analyst",
+      "required_documents": "Online application; CV; Bachelor transcript and degree certificate or expected graduation letter; Two referee recommendations for MSc; Statement of Purpose; English proficiency certificate; Passport copy; Photo"
+    },
+    {
+      "id": 6,
+      "program_name": "MSc in Computer Science",
+      "university": "Khalifa University of Science and Technology",
+      "city": "Abu Dhabi",
+      "field": "Computer Science",
+      "specialization": "Computer Science",
+      "minimum_gpa": 3,
+      "english_requirement": "iBT TOEFL 91 or IELTS Academic 6.5.",
+      "tuition_fee": "AED 150,000 total (AED 5,000 per credit x 30 credit hours)",
+      "duration": "1 year",
+      "suitable_backgrounds": "Computer Science; Software Engineering; Information Technology; Computer Engineering; Related computing discipline",
+      "education_skills": [
+        "Mathematics for Computing"
+      ],
+      "technical_skills": [
+        "Artificial Intelligence",
+        "Algorithms & Data Structures",
+        "Cloud Computing",
+        "Database Management"
+      ],
+      "soft_skills": [
+        "Problem Solving"
+      ],
+      "skills_gained": [
+        "advanced computing",
+        "ai/cs electives",
+        "research methods",
+        "system design",
+        "thesis writing"
+      ],
+      "career_outcomes": "Software Engineer; Systems Analyst; Applications Developer; Cyber Security Analyst; Information Systems Manager; AI or Data Analyst",
+      "required_documents": "Bachelor degree certificate; Official transcript showing grading scale; English proficiency certificate; CV; Passport-style photo; Valid passport; Statement of Purpose; Two referee recommendations"
+    },
+    {
+      "id": 8,
+      "program_name": "Master of Science in Software Engineering",
+      "university": "United Arab Emirates University",
+      "city": "Al Ain",
+      "field": "Software Engineering",
+      "specialization": "Software Engineering",
+      "minimum_gpa": 3,
+      "english_requirement": "IELTS Academic 6.0 or equivalent for programs delivered predominantly in English.",
+      "tuition_fee": "AED 72,000 total (AED 2,400 per credit x 30 credit hours)",
+      "duration": "2 years",
+      "suitable_backgrounds": "Software Engineering; Computer Science; Information Technology; Computer Engineering; Related field",
+      "education_skills": [
+        "Algorithms & Data Structures"
+      ],
+      "technical_skills": [
+        "Software Development",
+        "Object-Oriented Design",
+        "Software Testing"
+      ],
+      "soft_skills": [
+        "Problem Solving"
+      ],
+      "skills_gained": [
+        "requirements engineering",
+        "software construction",
+        "team-based development",
+        "testing and quality assurance",
+        "usability"
+      ],
+      "career_outcomes": "Software Engineer; QA Engineer; Requirements Engineer; Systems Developer; Technical Project Contributor",
+      "required_documents": "Electronic application form; Passport and identity documents as applicable; Official certificates and transcripts; IELTS or TOEFL score; Detailed CV; Two recommendation letters"
+    },
+    {
+      "id": 9,
+      "program_name": "Master of Science in Information Technology Management",
+      "university": "United Arab Emirates University",
+      "city": "Al Ain",
+      "field": "Information Technology",
+      "specialization": "Information Technology Management",
+      "minimum_gpa": 3,
+      "english_requirement": "IELTS Academic 6.0 or equivalent for programs delivered predominantly in English.",
+      "tuition_fee": "AED 72,000 total (AED 2,400 per credit x 30 credit hours)",
+      "duration": "2 years",
+      "suitable_backgrounds": "Information Systems; Information Technology; Computer Science; Business Information Technology; Related field",
+      "education_skills": [
+        "Information Systems",
+        "Systems Analysis"
+      ],
+      "technical_skills": [
+        "Data Analysis",
+        "Database Management",
+        "Information Systems"
+      ],
+      "soft_skills": [
+        "Analytical Thinking",
+        "Communication",
+        "Presentation Skills",
+        "Project Coordination"
+      ],
+      "skills_gained": [
+        "decision support",
+        "enterprise computing",
+        "information systems management",
+        "it leadership",
+        "knowledge management"
+      ],
+      "career_outcomes": "IT Project Lead; Information Systems Analyst; Technology Consultant; Enterprise Systems Specialist; IT Manager",
+      "required_documents": "Electronic application form; Passport and identity documents as applicable; Official certificates and transcripts; IELTS or TOEFL score; Detailed CV; Two recommendation letters"
+    },
+    {
+      "id": 10,
+      "program_name": "Master of Science in Internet of Things",
+      "university": "United Arab Emirates University",
+      "city": "Al Ain",
+      "field": "Internet of Things",
+      "specialization": "Internet of Things",
+      "minimum_gpa": 3,
+      "english_requirement": "IELTS Academic 6.0 or equivalent for programs delivered predominantly in English.",
+      "tuition_fee": "AED 72,000 total (AED 2,400 per credit x 30 credit hours)",
+      "duration": "2 years",
+      "suitable_backgrounds": "Computer Engineering; Electrical Engineering; Computer Science; Information Technology; Embedded Systems; Related field",
+      "education_skills": [
+        "Computer Networks"
+      ],
+      "technical_skills": [
+        "Embedded Systems",
+        "Networking",
+        "Cybersecurity"
+      ],
+      "soft_skills": [
+        "Systems Thinking",
+        "Problem Solving"
+      ],
+      "skills_gained": [
+        "application development",
+        "data mining",
+        "embedded and connected systems",
+        "iot architecture",
+        "smart systems design"
+      ],
+      "career_outcomes": "IoT Engineer; Embedded Systems Engineer; Smart Systems Developer; Edge Solutions Engineer; Connected Devices Specialist",
+      "required_documents": "Electronic application form; Passport and identity documents as applicable; Official certificates and transcripts; IELTS or TOEFL score; Detailed CV; Two recommendation letters"
+    },
+    {
+      "id": 11,
+      "program_name": "Master of Science in Artificial Intelligence",
+      "university": "University of Sharjah",
+      "city": "Sharjah",
+      "field": "Artificial Intelligence",
+      "specialization": "Artificial Intelligence",
+      "minimum_gpa": 3,
+      "english_requirement": "TOEFL ITP 550 or IELTS Academic 6.0.",
+      "tuition_fee": "AED 100,485 total (AED 3,045 per credit x 33 credit hours)",
+      "duration": "2-4 years",
+      "suitable_backgrounds": "Computer Science; Computer Engineering; Information Technology; Data Science; Related computing discipline",
+      "education_skills": [
+        "Mathematics for Computing",
+        "Research Skills"
+      ],
+      "technical_skills": [
+        "Machine Learning",
+        "Data Analysis"
+      ],
+      "soft_skills": [
+        "Problem Solving"
+      ],
+      "skills_gained": [
+        "advanced artificial intelligence",
+        "computer vision",
+        "data science",
+        "deep learning applications",
+        "natural language processing",
+        "research methodology"
+      ],
+      "career_outcomes": "AI Engineer; Machine Learning Engineer; Business Intelligence Developer; Data Engineer; AI Researcher; Data Scientist; Computational Statistician; User Experience Specialist",
+      "required_documents": "Certificate equivalency for degrees issued outside the UAE; Bachelor's degree certificate; Bachelor's transcript; Identity card and passport copy; Family book or residence visa; Two recommendation letters; CV; Two recent photos; English proficiency certificate; Application fee payment"
+    },
+    {
+      "id": 12,
+      "program_name": "Master of Science in Computer Science",
+      "university": "University of Sharjah",
+      "city": "Sharjah",
+      "field": "Computer Science",
+      "specialization": "Computer Science",
+      "minimum_gpa": 3,
+      "english_requirement": "TOEFL ITP 550 or IELTS Academic 6.0.",
+      "tuition_fee": "AED 103,530 total (AED 3,045 per credit x 34 credit hours)",
+      "duration": "2-4 years",
+      "suitable_backgrounds": "Computer Science; Software Engineering; Computer Engineering; Information Technology; Related computing discipline",
+      "education_skills": [
+        "Mathematics for Computing",
+        "Research Skills"
+      ],
+      "technical_skills": [
+        "Algorithms & Data Structures",
+        "Object-Oriented Design",
+        "Software Development"
+      ],
+      "soft_skills": [
+        "Problem Solving"
+      ],
+      "skills_gained": [
+        "advanced algorithms",
+        "advanced networks",
+        "data mining",
+        "machine learning",
+        "software engineering",
+        "systems design"
+      ],
+      "career_outcomes": "Professional Software Developer; Computing Specialist; Researcher; Roles in government agencies; Roles in business industries; Roles in research institutions",
+      "required_documents": "Certificate equivalency for degrees issued outside the UAE; Bachelor's degree certificate; Bachelor's transcript; Identity card and passport copy; Family book or residence visa; Two recommendation letters; CV; Two recent photos; English proficiency certificate; Application fee payment"
+    },
+    {
+      "id": 13,
+      "program_name": "Master of Science in Artificial Intelligence",
+      "university": "Ajman University",
+      "city": "Ajman",
+      "field": "Artificial Intelligence",
+      "specialization": "Artificial Intelligence",
+      "minimum_gpa": 3,
+      "english_requirement": "TOEFL PBT 550, TOEFL CBT 213, TOEFL iBT 79-80, or IELTS Academic 6.0.",
+      "tuition_fee": "AED 75,000 total (AED 2,500 per credit x 30 credit hours)",
+      "duration": "4 semesters",
+      "suitable_backgrounds": "Computer Science; Software Engineering; Computer Engineering; Information Technology; Directly related discipline",
+      "education_skills": [
+        "Research Skills"
+      ],
+      "technical_skills": [
+        "Artificial Intelligence",
+        "Machine Learning",
+        "Data Mining"
+      ],
+      "soft_skills": [
+        "Problem Solving"
+      ],
+      "skills_gained": [
+        "artificial intelligence",
+        "data mining",
+        "machine learning",
+        "research methods",
+        "robotics"
+      ],
+      "career_outcomes": "AI Engineer; Machine Learning Engineer; Data Scientist; AI Researcher",
+      "required_documents": "Bachelor's degree; Official transcript; English proficiency certificate; Other documents as required by Ajman University Graduate Student Catalog"
+    },
+    {
+      "id": 7,
+      "program_name": "Master of Science in Information Security",
+      "university": "United Arab Emirates University",
+      "city": "Al Ain",
+      "field": "Cybersecurity",
+      "specialization": "Information Security",
+      "minimum_gpa": 3,
+      "english_requirement": "IELTS Academic 6.0 or equivalent for programs delivered predominantly in English.",
+      "tuition_fee": "AED 72,000 total (AED 2,400 per credit x 30 credit hours)",
+      "duration": "2 years",
+      "suitable_backgrounds": "Information Security; Computer Science; Information Technology; Computer Engineering; Related field",
+      "education_skills": [
+        "Cryptography",
+        "Network Security"
+      ],
+      "technical_skills": [
+        "Cybersecurity",
+        "Linux",
+        "Networking",
+        "Secure Coding"
+      ],
+      "soft_skills": [
+        "Analytical Thinking"
+      ],
+      "skills_gained": [
+        "cryptography",
+        "enterprise security management",
+        "network security",
+        "security operations",
+        "software security"
+      ],
+      "career_outcomes": "Security Analyst; Cyber Security Engineer; SOC Analyst; Information Security Specialist; GRC Analyst",
+      "required_documents": "Electronic application form; Passport and identity documents as applicable; Official certificates and transcripts; IELTS or TOEFL score; Detailed CV; Two recommendation letters"
+    }
+  ],
+  "jobs": [
+    {
+      "id": 13,
+      "title": "Data Scientist / Data Analyst ",
+      "field": "Data Science ",
+      "city": "UAE",
+      "min_salary": 15000,
+      "max_salary": 25000,
+      "demand_index": "High",
+      "experience_level": "3-6 years",
+      "entry_level": false,
+      "technical_skills": [
+        "Data Analysis",
+        "Data Visualization",
+        "Machine Learning",
+        "Predictive Analytics",
+        "Python",
+        "SQL"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem Solving",
+        "Analytical Thinking",
+        "Teamwork"
+      ],
+      "tools": [
+        "Python",
+        "Sql",
+        "Power Bi",
+        "Tableau",
+        "Aws",
+        "Azure",
+        "Gcp",
+        "Git"
+      ],
+      "certification": [
+        "Google Data Analytics",
+        "IBM Data Science",
+        "Data Science Specialization",
+        "Python for Data Science'"
+      ],
+      "degree_required": "Master's degree in Data Science, Statistics, Computer Science, Biomedical Informatics, Applied Mathematics or related field",
+      "description": "Develops data pipelines, performs statistical and machine learning analysis, and builds dashboards to support healthcare, education, and research decision-making.",
+      "outcomes": "Strong skills in Python, SQL, statistics, machine learning, and ability to translate data into actionable insights for stakeholders.",
+      "job_link": "https://ae.linkedin.com/jobs/view/data-scientist-at-mohammed-bin-rashid-university-of-medicine-and-health-sciences-mbru-4398469286?position=3&pageNum=0&refId=LD%2Bwp1quXnUmbYNfCK8dbw%3D%3D&trackingId=rTLS11f4rbM6gZZsqXzB1w%3D%3D"
+    },
+    {
+      "id": 5,
+      "title": "DevSecOps Engineer",
+      "field": "Information Technology",
+      "city": "Abu Dhabi",
+      "min_salary": 15000,
+      "max_salary": 28000,
+      "demand_index": "High",
+      "experience_level": "3+ years",
+      "entry_level": false,
+      "technical_skills": [
+        "Cloud Computing",
+        "Cloud Security",
+        "DevOps",
+        "Docker",
+        "Kubernetes"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem Solving",
+        "Teamwork",
+        "Analytical Thinking"
+      ],
+      "tools": [
+        "Aws",
+        "Docker",
+        "Kubernetes",
+        "Linux",
+        "Mongodb"
+      ],
+      "certification": [
+        "AWS Certification",
+        "DevOps Certification",
+        "Security Certification"
+      ],
+      "degree_required": "Computer Science / Information Security / Computer Engineering",
+      "description": "Builds and manages secure, scalable cloud infrastructure and ensures system reliability and security",
+      "outcomes": "Ability to design secure cloud systems, automate deployments, and manage scalable infrastructure",
+      "job_link": "https://www.linkedin.com/jobs/cloud-engineer-jobs-uae/"
+    },
+    {
+      "id": 4,
+      "title": "Python Software Engineer",
+      "field": "Software Engineering",
+      "city": "UAE / Remote",
+      "min_salary": 15000,
+      "max_salary": 30000,
+      "demand_index": "High",
+      "experience_level": "3-5 years",
+      "entry_level": false,
+      "technical_skills": [
+        "CI/CD",
+        "Distributed Systems",
+        "Machine Learning",
+        "Python",
+        "System Design"
+      ],
+      "soft_skills": [
+        "Problem Solving",
+        "Analytical Thinking",
+        "Teamwork",
+        "Communication",
+        "Critical Thinking"
+      ],
+      "tools": [
+        "Python",
+        "Ci/Cd Tools",
+        "Docker",
+        "Kubernetes",
+        "Terraform"
+      ],
+      "certification": [
+        "Cloud Certification",
+        "DevOps Certification",
+        "AI Certification"
+      ],
+      "degree_required": "STEM field (Computer Science / Engineering)",
+      "description": "Builds scalable backend systems and infrastructure to support AI applications and services",
+      "outcomes": "Ability to design and deploy scalable systems and AI-based applications",
+      "job_link": "https://www.linkedin.com/jobs/ai-engineer-jobs-uae/"
+    },
+    {
+      "id": 3,
+      "title": "Data Analyst",
+      "field": "Data Science",
+      "city": "UAE / Remote",
+      "min_salary": 15000,
+      "max_salary": 30000,
+      "demand_index": "High",
+      "experience_level": "5+ years",
+      "entry_level": false,
+      "technical_skills": [
+        "Data Analysis",
+        "Python",
+        "Database Management"
+      ],
+      "soft_skills": [
+        "Analytical Thinking",
+        "Problem Solving",
+        "Communication",
+        "Teamwork",
+        "Critical Thinking"
+      ],
+      "tools": [
+        "Python",
+        "Sql",
+        "Airflow",
+        "Etl Tools"
+      ],
+      "certification": [
+        "Data Analytics Certification",
+        "Python Certification"
+      ],
+      "degree_required": "Quantitative field (Mathematics / Computer Science / Statistics)",
+      "description": "Analyzes data, builds datasets, and creates insights to support business decisions",
+      "outcomes": "Ability to analyze complex data, build dashboards, and support decision making",
+      "job_link": "https://www.linkedin.com/jobs/data-analyst-jobs-uae/"
+    },
+    {
+      "id": 1,
+      "title": "Software Engineer / Developer",
+      "field": "Software Engineering",
+      "city": "Dubai",
+      "min_salary": 12000,
+      "max_salary": 25000,
+      "demand_index": "High",
+      "experience_level": "0-1 years",
+      "entry_level": true,
+      "technical_skills": [
+        "Java",
+        "Software Testing"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Teamwork",
+        "Problem Solving",
+        "Analytical Thinking",
+        "Time Management"
+      ],
+      "tools": [
+        "Oracle",
+        "Java",
+        ".Net",
+        "Vb"
+      ],
+      "certification": [
+        "Java Certification",
+        "RHCE",
+        "Oracle"
+      ],
+      "degree_required": "Computer Science / Engineering",
+      "description": "Develops and maintains software applications based on requirements.",
+      "outcomes": "Ability to build, test and maintain software systems.",
+      "job_link": "https://www.linkedin.com/jobs/software-engineer-jobs-uae/"
+    },
+    {
+      "id": 2,
+      "title": "Cyber Investigation Specialist",
+      "field": "Cybersecurity",
+      "city": "Dubai/Abu Dhabi",
+      "min_salary": 20000,
+      "max_salary": 35000,
+      "demand_index": "High",
+      "experience_level": "3-5 years",
+      "entry_level": false,
+      "technical_skills": [
+        "Cybersecurity",
+        "Network Security"
+      ],
+      "soft_skills": [
+        "Analytical Thinking",
+        "Communication",
+        "Teamwork",
+        "Problem Solving"
+      ],
+      "tools": [
+        "Linux",
+        "Windows",
+        "Wpscan",
+        "Python",
+        "Bash"
+      ],
+      "certification": [
+        "GIAC",
+        "CEH",
+        "CISSP",
+        "OSCP"
+      ],
+      "degree_required": "Cybersecurity / Computer Science",
+      "description": "Investigates cybercrimes and analyzes threat actors across networks",
+      "outcomes": "Ability to perform professional cyber investigations, analyze threats, and produce reports",
+      "job_link": "https://www.linkedin.com/jobs/cyber-security-jobs-uae/"
+    },
+    {
+      "id": 12,
+      "title": "AI Engineer",
+      "field": "Data Engineering",
+      "city": "UAE",
+      "min_salary": 20000,
+      "max_salary": 30000,
+      "demand_index": "High",
+      "experience_level": "5+ years",
+      "entry_level": false,
+      "technical_skills": [
+        "Data Engineering",
+        "Deep Learning",
+        "Generative AI",
+        "Machine Learning",
+        "Natural Language Processing"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem Solving",
+        "Analytical Thinking",
+        "Client Management",
+        "Presentation Skills",
+        "Teamwork"
+      ],
+      "tools": [
+        "Python",
+        "Mlflow",
+        "Tableau",
+        "Power Bi",
+        "Aws Sagemaker",
+        "Azure Ai",
+        "Docker",
+        "Kubernetes",
+        "Pinecone",
+        "Weaviate",
+        "Mongodb",
+        "Postgres"
+      ],
+      "certification": [
+        "IBM AI Engineering'",
+        "Deep Learning Specialization",
+        "Machine Learning A-Z",
+        "Python & R",
+        "Generative AI (LangChain & HF)"
+      ],
+      "degree_required": "Bachelor's degree in Computer Science, AI, Software Engineering, Mathematics (Master's preferred)",
+      "description": "Designs, builds, and deploys scalable AI systems including LLM-based applications, RAG pipelines, and automation solutions for enterprise environments.",
+      "outcomes": "Strong expertise in AI/ML engineering, Python programming, cloud platforms, and ability to translate complex AI solutions into business value.",
+      "job_link": "https://www.linkedin.com/jobs/search?keywords=Artificial%2BIntelligence%2B%28AI%29&location=United%2BArab%2BEmirates&geoId=104305776&trk=public_jobs_jobs-search-bar_search-submit&currentJobId=4374706945&position=7&pageNum=0"
+    },
+    {
+      "id": 6,
+      "title": "Junior Network Engineer",
+      "field": "Network Engineering",
+      "city": "Sharjah",
+      "min_salary": 6000,
+      "max_salary": 10000,
+      "demand_index": "Medium",
+      "experience_level": "0-1 years",
+      "entry_level": true,
+      "technical_skills": [
+        "Network Security",
+        "Networking",
+        "Troubleshooting"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Teamwork",
+        "Problem Solving",
+        "Self Learning"
+      ],
+      "tools": [
+        "Routers",
+        "Switches",
+        "Firewalls",
+        "Networking Tools",
+        "Microsoft Office"
+      ],
+      "certification": [
+        "CCNA",
+        "CompTIA Network+",
+        "Fortinet NSE"
+      ],
+      "degree_required": "Electronics / Telecom / IT / Computer Science",
+      "description": "Assists in designing, deploying, and maintaining network systems under supervision",
+      "outcomes": "Ability to configure and troubleshoot networks and prepare for professional certifications",
+      "job_link": "https://www.linkedin.com/jobs/network-engineer-jobs-uae/"
+    },
+    {
+      "id": 8,
+      "title": "DevOps Engineer",
+      "field": "Information Technology",
+      "city": "Dubai / Remote",
+      "min_salary": 20000,
+      "max_salary": 40000,
+      "demand_index": "High",
+      "experience_level": "8+ years",
+      "entry_level": false,
+      "technical_skills": [
+        "CI/CD",
+        "Cloud Computing",
+        "DevOps",
+        "Kubernetes",
+        "Microservices",
+        "Cybersecurity"
+      ],
+      "soft_skills": [
+        "Leadership",
+        "Communication",
+        "Analytical Thinking",
+        "Problem Solving",
+        "Decision Making"
+      ],
+      "tools": [
+        "Aws",
+        "Gcp",
+        "Kubernetes",
+        "Terraform"
+      ],
+      "certification": [
+        "AWS Certification",
+        "Kubernetes Certification",
+        "DevOps Certification"
+      ],
+      "degree_required": "Computer Science / Engineering",
+      "description": "Leads DevOps teams and manages scalable, secure, and reliable cloud infrastructure systems",
+      "outcomes": "Ability to lead DevOps teams and design enterprise-level cloud infrastructure systems",
+      "job_link": "https://www.linkedin.com/jobs/devops-jobs-uae/"
+    },
+    {
+      "id": 14,
+      "title": "Machine Learning Engineer / MLOps Engineer",
+      "field": "Artificial Intelligence",
+      "city": "UAE",
+      "min_salary": 15000,
+      "max_salary": 25000,
+      "demand_index": "High",
+      "experience_level": "3-6 years",
+      "entry_level": false,
+      "technical_skills": [
+        "Data Engineering",
+        "Deep Learning",
+        "Experiment Design",
+        "Model Development",
+        "Machine Learning"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem Solving",
+        "Analytical Thinking",
+        "Teamwork",
+        "Client Management"
+      ],
+      "tools": [
+        "Python",
+        "Tensorflow",
+        "Pytorch",
+        "Scikit-Learn",
+        "Docker",
+        "Kubernetes",
+        "Mlflow",
+        "Spark",
+        "Databricks",
+        "Aws",
+        "Azure",
+        "Gcp"
+      ],
+      "certification": [
+        "Machine Learning Specialization",
+        "Deep Learning Specialization",
+        "MLOps Specialization",
+        "Docker & Kubernetes"
+      ],
+      "degree_required": "Bachelor?s or Master?s degree in Computer Science, Data Science, AI/ML or related field",
+      "description": "Designs, builds, and deploys machine learning models and scalable ML pipelines, ensuring performance, reliability, and integration into production systems.",
+      "outcomes": "Strong expertise in ML frameworks, MLOps, cloud platforms, and ability to translate business problems into production-ready AI solutions.",
+      "job_link": "https://www.linkedin.com/jobs/search?keywords=Data%2BScience&location=United%2BArab%2BEmirates&geoId=104305776&trk=public_jobs_jobs-search-bar_search-submit&currentJobId=4393283715&position=2&pageNum=0"
+    },
+    {
+      "id": 7,
+      "title": "IT Helpdesk Support Engineer",
+      "field": "Information Technology",
+      "city": "Abu Dhabi",
+      "min_salary": 7000,
+      "max_salary": 14000,
+      "demand_index": "High",
+      "experience_level": "2-4 years",
+      "entry_level": true,
+      "technical_skills": [
+        "Hardware Support",
+        "IT Support",
+        "Operating Systems",
+        "Troubleshooting"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Customer Service",
+        "Teamwork",
+        "Time Management",
+        "Professionalism"
+      ],
+      "tools": [
+        "Itsm Tools",
+        "Windows Os",
+        "Microsoft 365",
+        "Networking Tools",
+        "Ticketing Systems"
+      ],
+      "certification": [
+        "CompTIA A+"
+      ],
+      "degree_required": "Computer Science / Information Technology",
+      "description": "Provides first-line technical support, resolves user issues, and manages IT service requests",
+      "outcomes": "Ability to support users, troubleshoot IT issues, and manage service tickets efficiently",
+      "job_link": "https://www.linkedin.com/jobs/it-support-jobs-uae/"
+    },
+    {
+      "id": 9,
+      "title": "Database Administrator",
+      "field": "Information Technology",
+      "city": "Abu Dhabi",
+      "min_salary": 15000,
+      "max_salary": 20000,
+      "demand_index": "High",
+      "experience_level": "3+ years",
+      "entry_level": false,
+      "technical_skills": [
+        "Database Management",
+        "Data Analysis"
+      ],
+      "soft_skills": [
+        "Problem Solving",
+        "Communication",
+        "Teamwork",
+        "Responsibility"
+      ],
+      "tools": [
+        "Mysql",
+        "Mongodb",
+        "Postgresql",
+        "Clickhouse",
+        "Aws"
+      ],
+      "certification": [
+        "Oracle Certification",
+        "Database Certification",
+        "AWS Certification"
+      ],
+      "degree_required": "Computer Science / IT",
+      "description": "Manages, secures, and optimizes databases to ensure high performance and availability",
+      "outcomes": "Ability to manage large-scale databases, optimize performance, and ensure data reliability",
+      "job_link": "https://www.linkedin.com/jobs/database-administrator-jobs-uae/"
+    },
+    {
+      "id": 11,
+      "title": "Junior AI Engineer\\t",
+      "field": "Artificial Intelligence",
+      "city": "UAE",
+      "min_salary": 10000,
+      "max_salary": 15000,
+      "demand_index": "High",
+      "experience_level": "0-2 years",
+      "entry_level": true,
+      "technical_skills": [
+        "Artificial Intelligence",
+        "Data Analysis",
+        "Digital Transformation"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Teamwork",
+        "Problem Solving",
+        "Analytical Thinking",
+        "Adaptability",
+        "Self Learning"
+      ],
+      "tools": [
+        "AI Tools",
+        "Data Tools",
+        "Microsoft Office",
+        "Collaboration Tools"
+      ],
+      "certification": [
+        "AI Certification",
+        "Data Analytics Certification",
+        "Professional Development Courses"
+      ],
+      "degree_required": "Bachelor's degree in Computer Science, AI, or related field",
+      "description": "Assists in developing and implementing AI and machine learning models under guidance to support data-driven solutions.",
+      "outcomes": "Ability to learn quickly, adapt to different roles, and contribute to digital transformation projects.",
+      "job_link": "https://www.linkedin.com/jobs/search?keywords=Artificial%20Intelligence%20%28AI%29&location=United%20Arab%20Emirates&geoId=104305776&trk=public_jobs_jobs-search-bar_search-submit&position=1&pageNum=0"
+    },
+    {
+      "id": 10,
+      "title": "UI/UX Designer",
+      "field": "Human-Computer Interaction (HCI)",
+      "city": "Ras al-Khaimah",
+      "min_salary": 12000,
+      "max_salary": 15000,
+      "demand_index": "High",
+      "experience_level": "5+ years",
+      "entry_level": false,
+      "technical_skills": [
+        "Prototyping",
+        "System Design",
+        "UI/UX Design",
+        "Software Testing",
+        "Wireframing"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Creativity",
+        "Problem Solving",
+        "Teamwork",
+        "Leadership",
+        "Presentation Skills"
+      ],
+      "tools": [
+        "Figma",
+        "Adobe Xd",
+        "Sketch",
+        "Prototyping Tools"
+      ],
+      "certification": [
+        "UX Certification",
+        "UI Design Certification"
+      ],
+      "degree_required": "Computer Science / Design / Human-Computer Interaction",
+      "description": "Designs user-friendly digital interfaces and leads UX strategies across web and mobile platforms",
+      "outcomes": "Ability to design advanced user experiences and lead UI/UX projects across digital platforms",
+      "job_link": "https://www.linkedin.com/jobs/ui-ux-designer-jobs-uae/"
+    },
+    {
+      "id": 16,
+      "title": "UI/UX Designer Assistant",
+      "field": "Human-Computer Interaction (HCI)",
+      "city": "UAE",
+      "min_salary": 6000,
+      "max_salary": 7000,
+      "demand_index": "Medium",
+      "experience_level": "0-1 years",
+      "entry_level": true,
+      "technical_skills": [
+        "Prototyping",
+        "Wireframing",
+        "UI/UX Design"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Teamwork",
+        "Problem Solving",
+        "Adaptability"
+      ],
+      "tools": [
+        "Figma",
+        "Adobe XD",
+        "Prototyping Tools"
+      ],
+      "certification": [
+        "UI Design Certification",
+        "UX Certification"
+      ],
+      "degree_required": "Design / Computer Science",
+      "description": "Assists in designing user interfaces, creating wireframes and prototypes, and supporting user experience research for digital products.",
+      "outcomes": "Ability to design UI screens, create prototypes, improve user experience, and collaborate with development teams.",
+      "job_link": "https://www.linkedin.com/jobs/search/?currentJobId=4397782180&f_E=1%2C2&geoId=104305776&keywords=UX%2FUI&origin=JOB_SEARCH_PAGE_SEARCH_BUTTON&refresh=true&spellCorrectionEnabled=true"
+    },
+    {
+      "id": 17,
+      "title": "Junior Software Developer",
+      "field": "Software Engineering",
+      "city": "UAE",
+      "min_salary": 6000,
+      "max_salary": 10000,
+      "demand_index": "Medium",
+      "experience_level": "0-2 years",
+      "entry_level": true,
+      "technical_skills": [
+        "Algorithms & Data Structures",
+        "Software Testing",
+        "Software Development",
+        "System Design",
+        "Object-Oriented Design"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Teamwork",
+        "Problem Solving",
+        "Adaptability"
+      ],
+      "tools": [
+        "Git",
+        "Collaboration Tools"
+      ],
+      "certification": [
+        "Professional Development Courses",
+        "Java Certification",
+        "Python Certification"
+      ],
+      "degree_required": "Computer Science / Software Engineering",
+      "description": "Assists in developing, testing, debugging, and maintaining web applications while collaborating with development teams.",
+      "outcomes": "Ability to develop applications, debug issues, collaborate with teams, and follow coding standards.",
+      "job_link": "https://www.linkedin.com/jobs/search/?currentJobId=4383756885&f_E=1%2C2&geoId=104305776&keywords=computer%20science&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&spellCorrectionEnabled=true"
+    },
+    {
+      "id": 18,
+      "title": "Junior Front-End Developer",
+      "field": "Software Engineering",
+      "city": "UAE",
+      "min_salary": 6000,
+      "max_salary": 10000,
+      "demand_index": "High",
+      "experience_level": "0-2 years",
+      "entry_level": true,
+      "technical_skills": [
+        "Prototyping",
+        "UI/UX Design",
+        "Data Visualization",
+        "Software Development"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Teamwork",
+        "Problem Solving",
+        "Time Management",
+        "Adaptability"
+      ],
+      "tools": [
+        "Git",
+        "Figma",
+        "Adobe XD",
+        "Prototyping Tools"
+      ],
+      "certification": [
+        "UI Design Certification",
+        "UX Certification",
+        "Professional Development Courses"
+      ],
+      "degree_required": "Computer Science / Software Engineering ",
+      "description": "Develops and maintains user interfaces, collaborates with teams, and improves website performance and usability.",
+      "outcomes": "Ability to build user interfaces, improve user experience, collaborate with teams, and optimize performance.",
+      "job_link": "https://www.linkedin.com/jobs/search/?currentJobId=4401026329&f_E=1%2C2&geoId=104305776&keywords=computer%20science&origin=JOB_SEARCH_PAGE_KEYWORD_AUTOCOMPLETE&refresh=true&spellCorrectionEnabled=true"
+    },
+    {
+      "id": 15,
+      "title": "Junior Business Analyst",
+      "field": "Information Systems",
+      "city": "UAE",
+      "min_salary": 7000,
+      "max_salary": 1000,
+      "demand_index": "High",
+      "experience_level": "0-3 years",
+      "entry_level": true,
+      "technical_skills": [
+        "Software Testing",
+        "Data Analysis",
+        "Information Systems"
+      ],
+      "soft_skills": [
+        "Analytical Thinking",
+        "Problem Solving",
+        "Communication",
+        "Teamwork"
+      ],
+      "tools": [
+        "Microsoft Office",
+        "Collaboration Tools"
+      ],
+      "certification": [
+        "Professional Development Courses",
+        "Data Analytics Certification",
+        "Google Data Analytics"
+      ],
+      "degree_required": "Business / Information Systems / IT",
+      "description": "Supports business requirements analysis, documentation, and testing activities while working between business and IT teams.",
+      "outcomes": "Ability to analyse business needs, document requirements, support testing and UAT, and coordinate with stakeholders.",
+      "job_link": null
+    }
+  ],
+  "courses": [
+    {
+      "id": 1,
+      "title": "Java Programming Specialization\n",
+      "provider": "Coursera",
+      "field": "Software Development",
+      "skills": [
+        "java",
+        "object-oriented programming",
+        "data structures",
+        "algorithms",
+        "software design"
+      ],
+      "level": "Intermediate\n",
+      "duration": "6 months                        ",
+      "price": "Coursera Subscription",
+      "course_link": "https://www.coursera.org/specializations/java-programming\n"
+    },
+    {
+      "id": 2,
+      "title": "Linux Administration Bootcamp",
+      "provider": "Udemy",
+      "field": "System Administration",
+      "skills": [
+        "linux",
+        "system administration"
+      ],
+      "level": "Beginner",
+      "duration": "9h 19m ",
+      "price": "79.99 USD",
+      "course_link": "https://www.udemy.com/course/linux-administration-bootcamp/\n"
+    },
+    {
+      "id": 3,
+      "title": "Ethical Hacking",
+      "provider": "Cybrary",
+      "field": "Cybersecurity",
+      "skills": [
+        "ethical hacking",
+        "penetration testing",
+        "vulnerability analysis",
+        "network security",
+        "malware analysis",
+        "social engineering",
+        "web application security"
+      ],
+      "level": "Intermediate",
+      "duration": "30h 56m ",
+      "price": "Free / Subscription (Cybrary Insider)",
+      "course_link": "https://www.cybrary.it/course/ethical-hacking/\n"
+    },
+    {
+      "id": 4,
+      "title": "Offensive Pentesting Path",
+      "provider": "TryHackMe",
+      "field": "Cybersecurity / Penetration Testing",
+      "skills": [
+        "penetration testing",
+        "ethical hacking",
+        "network security",
+        "web exploitation",
+        "vulnerability assessment",
+        "metasploit",
+        "nmap",
+        "burp suite",
+        "privilege escalation"
+      ],
+      "level": "Intermediate",
+      "duration": "30-60 hours",
+      "price": "Subscription (TryHackMe Premium)",
+      "course_link": "\nhttps://tryhackme.com/path/outline/pentesting\n"
+    },
+    {
+      "id": 5,
+      "title": "CISSP (Certified Information Systems Security Professional)",
+      "provider": "Cybrary",
+      "field": "Cybersecurity",
+      "skills": [
+        "information security",
+        "risk management",
+        "network security",
+        "identity and access management",
+        "security operations",
+        "security architecture",
+        "compliance",
+        "cryptography"
+      ],
+      "level": "Advanced",
+      "duration": "33h 28m ",
+      "price": "Free / Subscription (Cybrary Insider)",
+      "course_link": "\nhttps://www.cybrary.it/course/cissp/\n"
+    },
+    {
+      "id": 6,
+      "title": "IBM Cybersecurity Analyst Professional Certificate",
+      "provider": "Coursera",
+      "field": "Cybersecurity",
+      "skills": [
+        "cybersecurity",
+        "network security",
+        "incident response",
+        "penetration testing",
+        "digital forensics",
+        "threat intelligence",
+        "identity and access management",
+        "risk management",
+        "linux",
+        "siem"
+      ],
+      "level": "Beginner",
+      "duration": "4 months",
+      "price": "Subscription (Coursera Monthly)",
+      "course_link": "https://www.coursera.org/professional-certificates/ibm-cybersecurity-analyst"
+    },
+    {
+      "id": 7,
+      "title": "Google Data Analytics Professional Certificate",
+      "provider": "Coursera",
+      "field": "Data Analytics",
+      "skills": [
+        "data analysis",
+        "sql",
+        "data cleaning",
+        "data visualization",
+        "r programming",
+        "tableau",
+        "spreadsheets",
+        "data storytelling",
+        "data ethics"
+      ],
+      "level": "Beginner",
+      "duration": "6 months                        ",
+      "price": "Subscription (Coursera Monthly)",
+      "course_link": "https://www.coursera.org/professional-certificates/google-data-analytics\n"
+    },
+    {
+      "id": 8,
+      "title": "Data Analytics Certification",
+      "provider": "DataCamp",
+      "field": "Data Analytics",
+      "skills": [
+        "data analysis",
+        "sql",
+        "data cleaning",
+        "data validation",
+        "data visualization",
+        "statistical analysis",
+        "exploratory data analysis",
+        "reporting",
+        "business insights"
+      ],
+      "level": "Intermediate",
+      "duration": "1-30 days (certification process)",
+      "price": "Subscription (DataCamp Premium)",
+      "course_link": "\nhttps://www.datacamp.com/certification/data-analyst\n"
+    },
+    {
+      "id": 9,
+      "title": "Python for Everybody Specialization",
+      "provider": "Coursera",
+      "field": "Programming / Software Development",
+      "skills": [
+        "python programming",
+        "data structures",
+        "file handling",
+        "web scraping",
+        "apis",
+        "databases",
+        "problem solving",
+        "scripting"
+      ],
+      "level": "Beginner",
+      "duration": "2 months",
+      "price": "Subscription (Coursera Monthly)",
+      "course_link": "\nhttps://www.coursera.org/specializations/python\n"
+    },
+    {
+      "id": 10,
+      "title": "Python Programmer Track",
+      "provider": "DataCamp",
+      "field": "Programming / Software Development",
+      "skills": [
+        "python programming",
+        "data manipulation",
+        "object-oriented programming",
+        "apis",
+        "web scraping",
+        "unit testing",
+        "software engineering",
+        "data structures",
+        "git"
+      ],
+      "level": "Beginner",
+      "duration": "71 hours",
+      "price": "Subscription (DataCamp Premium)",
+      "course_link": "\nhttps://www.datacamp.com/tracks/python-programmer\n"
+    },
+    {
+      "id": 11,
+      "title": "Complete Python Bootcamp From Zero to Hero in Python",
+      "provider": "Udemy",
+      "field": "Programming / Software Development",
+      "skills": [
+        "python programming",
+        "object-oriented programming",
+        "data structures",
+        "functions",
+        "file handling",
+        "debugging",
+        "automation",
+        "web scraping",
+        "apis",
+        "unit testing"
+      ],
+      "level": "Beginner",
+      "duration": "22h 23m",
+      "price": "109.99 USD",
+      "course_link": "\nhttps://www.udemy.com/course/complete-python-bootcamp/"
+    },
+    {
+      "id": 12,
+      "title": "AWS Certified Cloud Practitioner",
+      "provider": "AWS",
+      "field": "Cloud Computing",
+      "skills": [
+        "cloud computing",
+        "aws services",
+        "cloud architecture",
+        "security and compliance",
+        "billing and pricing",
+        "networking",
+        "storage",
+        "compute services",
+        "identity and access management"
+      ],
+      "level": "Beginner",
+      "duration": "90 minutes ",
+      "price": "100 USD",
+      "course_link": "https://aws.amazon.com/certification/certified-cloud-practitioner/\n"
+    },
+    {
+      "id": 13,
+      "title": "AWS Cloud Solutions Architect Professional Certificate",
+      "provider": "Coursera",
+      "field": "Cloud Computing",
+      "skills": [
+        "aws services",
+        "cloud architecture",
+        "solution architecture",
+        "cloud security",
+        "data lakes",
+        "networking",
+        "serverless computing",
+        "cloud infrastructure",
+        "data engineering",
+        "api gateway"
+      ],
+      "level": "Intermediate",
+      "duration": "2 months",
+      "price": "Subscription (Coursera Monthly)",
+      "course_link": "\nhttps://www.coursera.org/professional-certificates/aws-cloud-solutions-architect\n"
+    },
+    {
+      "id": 14,
+      "title": "IBM DevOps and Software Engineering Professional Certificate",
+      "provider": "Coursera",
+      "field": "DevOps / Software Engineering",
+      "skills": [
+        "devops",
+        "ci/cd",
+        "docker",
+        "kubernetes",
+        "git",
+        "github",
+        "linux",
+        "cloud computing",
+        "microservices",
+        "serverless",
+        "python",
+        "agile",
+        "scrum"
+      ],
+      "level": "Beginner",
+      "duration": "6 months                        ",
+      "price": "Subscription (Coursera Monthly)",
+      "course_link": "\nhttps://www.coursera.org/professional-certificates/devops-and-software-engineering\n"
+    },
+    {
+      "id": 15,
+      "title": "IBM AI Engineering Professional Certificate",
+      "provider": "Coursera",
+      "field": "AI / Machine Learning",
+      "skills": [
+        "machine learning",
+        "deep learning",
+        "neural networks",
+        "tensorflow",
+        "pytorch",
+        "computer vision",
+        "nlp",
+        "generative ai",
+        "model evaluation"
+      ],
+      "level": "Intermediate",
+      "duration": "6 months                        ",
+      "price": "Subscription (Coursera Monthly)",
+      "course_link": "\nhttps://www.coursera.org/professional-certificates/ai-engineer"
+    },
+    {
+      "id": 16,
+      "title": "AWS Certified Cloud Practitioner",
+      "provider": "AWS",
+      "field": "Cloud Computing",
+      "skills": [
+        "cloud computing",
+        "aws services",
+        "cloud architecture",
+        "security and compliance",
+        "billing and pricing",
+        "networking",
+        "storage",
+        "compute services",
+        "identity and access management"
+      ],
+      "level": "Beginner",
+      "duration": "90 minutes ",
+      "price": "100 USD",
+      "course_link": "https://aws.amazon.com/certification/certified-cloud-practitioner/\n"
+    },
+    {
+      "id": 17,
+      "title": "IBM DevOps and Software Engineering Professional Certificate",
+      "provider": "Coursera",
+      "field": "DevOps / Software Engineering",
+      "skills": [
+        "devops",
+        "ci/cd",
+        "docker",
+        "kubernetes",
+        "git",
+        "github",
+        "linux",
+        "cloud computing",
+        "microservices",
+        "serverless",
+        "python",
+        "agile",
+        "scrum"
+      ],
+      "level": "Beginner",
+      "duration": "6 months                        ",
+      "price": "Subscription (Coursera Monthly)",
+      "course_link": "\nhttps://www.coursera.org/professional-certificates/devops-and-software-engineering\n"
+    },
+    {
+      "id": 18,
+      "title": "The Complete Cyber Security Course: From Beginner to Advanced",
+      "provider": "Udemy",
+      "field": "Cybersecurity",
+      "skills": [
+        "cybersecurity",
+        "network security",
+        "ethical hacking",
+        "malware analysis",
+        "incident response",
+        "threat detection",
+        "encryption",
+        "social engineering",
+        "risk assessment"
+      ],
+      "level": "Beginner to Advanced",
+      "duration": "7h 33m",
+      "price": "19.99 USD",
+      "course_link": "\nhttps://www.udemy.com/course/cyber-security-course/"
+    },
+    {
+      "id": 19,
+      "title": "Cisco CCNA Complete Course",
+      "provider": "Udemy",
+      "field": "Networking / Cybersecurity",
+      "skills": [
+        "networking fundamentals",
+        "routing and switching",
+        "tcp/ip",
+        "subnetting",
+        "vlan",
+        "network security",
+        "troubleshooting",
+        "cisco devices configuration"
+      ],
+      "level": "Beginner to Intermediate",
+      "duration": "42h 42m",
+      "price": "79.99 USD",
+      "course_link": "https://www.udemy.com/course/ccna-complete/\n"
+    },
+    {
+      "id": 20,
+      "title": "CompTIA Network+ (N10-008)ÿ",
+      "provider": "Udemy",
+      "field": "Networking / Cybersecurity",
+      "skills": [
+        "networking fundamentals",
+        "tcp/ip",
+        "routing and switching",
+        "subnetting",
+        "network troubleshooting",
+        "network security",
+        "protocols",
+        "cabling",
+        "network configuration"
+      ],
+      "level": "Beginner to Intermediate",
+      "duration": "20h 22m",
+      "price": "19.99 USD",
+      "course_link": "\nhttps://www.udemy.com/course/comptia-network-n10-008/\n"
+    },
+    {
+      "id": 21,
+      "title": "The Bits and Bytes of Computer Networking",
+      "provider": "Coursera",
+      "field": "Networking / IT",
+      "skills": [
+        "computer networking",
+        "tcp/ip",
+        "network protocols",
+        "network troubleshooting",
+        "dns",
+        "dhcp",
+        "network architecture",
+        "vpn",
+        "cloud networking"
+      ],
+      "level": "Beginner",
+      "duration": "2 weeks",
+      "price": "Subscription (Coursera Monthly)",
+      "course_link": "https://www.coursera.org/learn/computer-networking\n"
+    },
+    {
+      "id": 22,
+      "title": "Fortinet 6.4: De principiante a experto",
+      "provider": "Udemy",
+      "field": "Networking / Cybersecurity",
+      "skills": [
+        "network security",
+        "firewall configuration",
+        "fortigate",
+        "vpn configuration",
+        "ipsec vpn",
+        "ssl vpn",
+        "intrusion prevention system",
+        "web filtering",
+        "network troubleshooting",
+        "sd-wan"
+      ],
+      "level": "Intermediate",
+      "duration": "22h 39m",
+      "price": "19.99 USD",
+      "course_link": "https://www.udemy.com/course/fortinet-nse4/"
+    },
+    {
+      "id": 23,
+      "title": "CompTIA A+ Core 1 (220-1201)",
+      "provider": "Udemy",
+      "field": "IT Support / Networking",
+      "skills": [
+        "computer hardware",
+        "networking fundamentals",
+        "mobile devices",
+        "cloud computing",
+        "virtualization",
+        "troubleshooting",
+        "it support",
+        "network troubleshooting"
+      ],
+      "level": "Beginner",
+      "duration": "26hh 5m",
+      "price": "74.99 USD",
+      "course_link": "https://www.udemy.com/course/comptia-a-core-1/  "
+    },
+    {
+      "id": 24,
+      "title": "AWS Certification",
+      "provider": "AWS",
+      "field": "Cloud Computing",
+      "skills": [
+        "cloud computing",
+        "aws services",
+        "cloud architecture",
+        "networking",
+        "security",
+        "devops",
+        "data analytics",
+        "machine learning",
+        "storage",
+        "compute services"
+      ],
+      "level": "Beginner to Advanced",
+      "duration": "weeks to months",
+      "price": "100–300 USD Exam Fee (Depending on Level)",
+      "course_link": "https://aws.amazon.com/certification/\n"
+    },
+    {
+      "id": 25,
+      "title": "Certified Kubernetes Administrator (CKA) with Practice Tests",
+      "provider": "Udemy",
+      "field": "Cloud Computing / DevOps",
+      "skills": [
+        "kubernetes",
+        "container orchestration",
+        "cluster management",
+        "deployment",
+        "networking",
+        "storage",
+        "troubleshooting",
+        "devops",
+        "cloud native applications"
+      ],
+      "level": "Intermediate",
+      "duration": "26hh 6m",
+      "price": "129.99 USD",
+      "course_link": "\nhttps://www.udemy.com/course/certified-kubernetes-administrator-with-practice-tests/\n"
+    },
+    {
+      "id": 26,
+      "title": "IBM DevOps and Software Engineering Professional Certificate",
+      "provider": "Coursera",
+      "field": "DevOps / Software Engineering",
+      "skills": [
+        "devops",
+        "ci/cd",
+        "docker",
+        "kubernetes",
+        "git",
+        "github",
+        "linux",
+        "cloud computing",
+        "microservices",
+        "serverless",
+        "python",
+        "agile",
+        "scrum"
+      ],
+      "level": "Beginner",
+      "duration": "6 months                        ",
+      "price": "Subscription (Coursera Monthly)",
+      "course_link": "\nhttps://www.coursera.org/professional-certificates/devops-and-software-engineering"
+    },
+    {
+      "id": 27,
+      "title": "Oracle Certification",
+      "provider": "Oracle",
+      "field": "Database / Cloud / Programming",
+      "skills": [
+        "database management",
+        "sql",
+        "cloud computing",
+        "java programming",
+        "data analytics",
+        "system administration",
+        "security",
+        "application development"
+      ],
+      "level": "Beginner to Advanced",
+      "duration": "weeks to months depending on certification",
+      "price": "Exam Fee Around 100–300 USD",
+      "course_link": "https://education.oracle.com/oracle-certification-path/pFamily_32\n"
+    },
+    {
+      "id": 28,
+      "title": "Databases and SQL for Data Science with Python",
+      "provider": "Coursera",
+      "field": "Data Analytics / Database",
+      "skills": [
+        "sql",
+        "data querying",
+        "data manipulation",
+        "relational databases",
+        "joins",
+        "subqueries",
+        "data analysis",
+        "data filtering",
+        "data aggregation"
+      ],
+      "level": "Beginner",
+      "duration": "2 weeks",
+      "price": "Subscription (Coursera Monthly)",
+      "course_link": "\nhttps://www.coursera.org/learn/sql-data-science\n"
+    },
+    {
+      "id": 29,
+      "title": "AWS Certification",
+      "provider": "AWS",
+      "field": "Cloud Computing",
+      "skills": [
+        "cloud computing",
+        "aws services",
+        "cloud architecture",
+        "networking",
+        "security",
+        "devops",
+        "data analytics",
+        "machine learning",
+        "storage",
+        "compute services"
+      ],
+      "level": "Beginner to Advanced",
+      "duration": "weeks to months",
+      "price": "100–300 USD Exam Fee (Depending on Level)",
+      "course_link": "\nhttps://aws.amazon.com/certification/\n"
+    },
+    {
+      "id": 30,
+      "title": "AWS Cloud Solutions Architect Professional Certificate",
+      "provider": "Coursera",
+      "field": "Cloud Computing",
+      "skills": [
+        "aws services",
+        "cloud architecture",
+        "solution architecture",
+        "cloud security",
+        "networking",
+        "storage",
+        "compute services",
+        "serverless computing",
+        "api gateway",
+        "data engineering"
+      ],
+      "level": "Intermediate",
+      "duration": "2 months",
+      "price": "Subscription (Coursera Monthly)",
+      "course_link": "\nhttps://www.coursera.org/professional-certificates/aws-cloud-solutions-architect"
+    },
+    {
+      "id": 31,
+      "title": "Interaction Design Foundation Courses (UX/UI Design)",
+      "provider": "IxDF",
+      "field": "UX / UI Design",
+      "skills": [
+        "ux design",
+        "ui design",
+        "user research",
+        "usability testing",
+        "interaction design",
+        "wireframing",
+        "prototyping",
+        "design thinking",
+        "human-computer interaction"
+      ],
+      "level": "Beginner to Advanced",
+      "duration": "2-4 hours/week",
+      "price": "22 USD/Month",
+      "course_link": "https://ixdf.org/courses\n"
+    },
+    {
+      "id": 32,
+      "title": "Google UX Design Professional Certificate",
+      "provider": "Coursera",
+      "field": "UX / UI Design",
+      "skills": [
+        "ux design",
+        "user research",
+        "wireframing",
+        "prototyping",
+        "usability testing",
+        "design thinking",
+        "information architecture",
+        "user-centered design",
+        "figma",
+        "adobe xd"
+      ],
+      "level": "Beginner",
+      "duration": "6 months                        ",
+      "price": "Subscription (Coursera Monthly)",
+      "course_link": "\nhttps://www.coursera.org/professional-certificates/google-ux-design\n\n"
+    },
+    {
+      "id": 33,
+      "title": "UI / UX Design Specialization",
+      "provider": "Coursera",
+      "field": "UX / UI Design",
+      "skills": [
+        "ux design",
+        "ui design",
+        "user research",
+        "wireframing",
+        "prototyping",
+        "interaction design",
+        "information architecture",
+        "visual design",
+        "responsive web design",
+        "design thinking"
+      ],
+      "level": "Beginner",
+      "duration": "2 months",
+      "price": "Subscription (Coursera Monthly)",
+      "course_link": "https://www.coursera.org/specializations/ui-ux-design\n"
+    },
+    {
+      "id": 34,
+      "title": "UI & UX Web Design using Adobe XD",
+      "provider": "Coursera",
+      "field": "UX / UI Design",
+      "skills": [
+        "ux design",
+        "ui design",
+        "adobe xd",
+        "wireframing",
+        "prototyping",
+        "web design",
+        "mobile app design",
+        "interaction design",
+        "design systems"
+      ],
+      "level": "Beginner",
+      "duration": "9h 43m",
+      "price": "109.99 USD",
+      "course_link": "https://www.udemy.com/course/ui-ux-web-design-using-adobe-xd/"
+    },
+    {
+      "id": 35,
+      "title": "IBM AI Engineering Professional Certificate",
+      "provider": "Coursera",
+      "field": "AI / Machine Learning",
+      "skills": [
+        "machine learning",
+        "deep learning",
+        "neural networks",
+        "tensorflow",
+        "pytorch",
+        "computer vision",
+        "nlp",
+        "generative ai",
+        "model evaluation"
+      ],
+      "level": "Intermediate",
+      "duration": "6 months                        ",
+      "price": "Subscription (Coursera Monthly)",
+      "course_link": "https://www.coursera.org/professional-certificates/ai-engineer\n"
+    },
+    {
+      "id": 36,
+      "title": "The Data Analyst Course: Complete Data Analyst Bootcamp",
+      "provider": "Udemy",
+      "field": "Data Analytics",
+      "skills": [
+        "python",
+        "numpy",
+        "pandas",
+        "data cleaning",
+        "data preprocessing",
+        "data visualization",
+        "statistics",
+        "data analysis",
+        "apis",
+        "real-world projects"
+      ],
+      "level": "Beginner",
+      "duration": "21h 29m",
+      "price": "89.99 USD",
+      "course_link": "\nhttps://www.udemy.com/course/the-data-analyst-course-complete-data-analyst-bootcamp/\n"
+    },
+    {
+      "id": 37,
+      "title": "Career Success Specialization",
+      "provider": "Coursera",
+      "field": "Business / Personal Development",
+      "skills": [
+        "communication",
+        "project management",
+        "time management",
+        "leadership",
+        "problem solving",
+        "business writing",
+        "negotiation",
+        "critical thinking",
+        "teamwork"
+      ],
+      "level": "Beginner",
+      "duration": "2 months",
+      "price": "Subscription (Coursera Monthly)",
+      "course_link": "https://www.coursera.org/specializations/career-success"
+    },
+    {
+      "id": 38,
+      "title": "IBM AI Engineering Professional Certificate",
+      "provider": "Coursera",
+      "field": "AI / Machine Learning",
+      "skills": [
+        "machine learning",
+        "deep learning",
+        "neural networks",
+        "tensorflow",
+        "pytorch",
+        "computer vision",
+        "nlp",
+        "generative ai",
+        "model evaluation"
+      ],
+      "level": "Intermediate",
+      "duration": "6 months                        ",
+      "price": "Subscription (Coursera Monthly)",
+      "course_link": "https://www.coursera.org/professional-certificates/ai-engineer"
+    },
+    {
+      "id": 39,
+      "title": "Deep Learning Specialization",
+      "provider": "Coursera",
+      "field": "Business / Personal Development",
+      "skills": [
+        "communication",
+        "project management",
+        "time management",
+        "leadership",
+        "problem solving",
+        "business writing",
+        "negotiation",
+        "critical thinking",
+        "teamwork"
+      ],
+      "level": "Intermediate",
+      "duration": "3 months",
+      "price": "Subscription (Coursera Monthly)",
+      "course_link": "\nhttps://www.coursera.org/specializations/deep-learning\n"
+    },
+    {
+      "id": 40,
+      "title": "Machine Learning A-Z?: AI, Python & R",
+      "provider": "Udemy",
+      "field": "AI / Machine Learning",
+      "skills": [
+        "machine learning",
+        "data science",
+        "python",
+        "r programming",
+        "data preprocessing",
+        "regression",
+        "classification",
+        "clustering",
+        "model evaluation",
+        "reinforcement learning"
+      ],
+      "level": "Beginner to Intermediate",
+      "duration": "42h 44m ",
+      "price": "94.99 USD",
+      "course_link": "https://www.udemy.com/course/machinelearning/\n"
+    },
+    {
+      "id": 41,
+      "title": "Complete Generative AI Course With Langchain and Huggingface",
+      "provider": "Udemy",
+      "field": "AI / Machine Learning",
+      "skills": [
+        "generative ai",
+        "langchain",
+        "hugging face",
+        "llms",
+        "nlp",
+        "rag pipelines",
+        "chatbot development",
+        "model deployment",
+        "prompt engineering",
+        "vector databases"
+      ],
+      "level": "Intermediate",
+      "duration": "57h 37m",
+      "price": "64.99 USD",
+      "course_link": "https://www.udemy.com/course/complete-generative-ai-course-with-langchain-and-huggingface/"
+    },
+    {
+      "id": 42,
+      "title": "IBM AI Engineering Professional Certificate",
+      "provider": "Coursera",
+      "field": "AI / Machine Learning",
+      "skills": [
+        "machine learning",
+        "deep learning",
+        "neural networks",
+        "tensorflow",
+        "pytorch",
+        "computer vision",
+        "nlp",
+        "generative ai",
+        "model evaluation"
+      ],
+      "level": "Intermediate",
+      "duration": "6 months                        ",
+      "price": "Subscription (Coursera Monthly)",
+      "course_link": "https://www.coursera.org/professional-certificates/ai-engineer\n\n"
+    },
+    {
+      "id": 43,
+      "title": "Deep Learning Specialization",
+      "provider": "Coursera",
+      "field": "Business / Personal Development",
+      "skills": [
+        "communication",
+        "project management",
+        "time management",
+        "leadership",
+        "problem solving",
+        "business writing",
+        "negotiation",
+        "critical thinking",
+        "teamwork"
+      ],
+      "level": "Intermediate",
+      "duration": "3 months",
+      "price": "Subscription (Coursera Monthly)",
+      "course_link": "\nhttps://www.coursera.org/specializations/deep-learning\n"
+    },
+    {
+      "id": 44,
+      "title": "Machine Learning A-Z?: AI, Python & R",
+      "provider": "Udemy",
+      "field": "AI / Machine Learning",
+      "skills": [
+        "machine learning",
+        "data science",
+        "python",
+        "r programming",
+        "data preprocessing",
+        "regression",
+        "classification",
+        "clustering",
+        "model evaluation",
+        "reinforcement learning"
+      ],
+      "level": "Beginner to Intermediate",
+      "duration": "42h 44m ",
+      "price": "94.99 USD",
+      "course_link": "https://www.udemy.com/course/machinelearning/\n"
+    },
+    {
+      "id": 45,
+      "title": "Complete Generative AI Course With Langchain and Huggingface",
+      "provider": "Udemy",
+      "field": "AI / Machine Learning",
+      "skills": [
+        "generative ai",
+        "langchain",
+        "hugging face",
+        "llms",
+        "nlp",
+        "rag pipelines",
+        "chatbot development",
+        "model deployment",
+        "prompt engineering",
+        "vector databases"
+      ],
+      "level": "Intermediate",
+      "duration": "57h 37m",
+      "price": "64.99 USD",
+      "course_link": "https://www.udemy.com/course/complete-generative-ai-course-with-langchain-and-huggingface/"
+    },
+    {
+      "id": 46,
+      "title": "Machine Learning Specialization",
+      "provider": "Coursera",
+      "field": "AI / Machine Learning",
+      "skills": [
+        "machine learning",
+        "supervised learning",
+        "unsupervised learning",
+        "regression",
+        "classification",
+        "clustering",
+        "neural networks",
+        "model evaluation",
+        "feature engineering",
+        "python"
+      ],
+      "level": "{machine learning,supervised learning,unsupervised learning,regression,classification,clustering,neural networks,model evaluation,feature engineering,python}",
+      "duration": "2 months",
+      "price": "Subscription (Coursera Monthly)",
+      "course_link": "https://www.coursera.org/specializations/machine-learning-introduction\n"
+    },
+    {
+      "id": 47,
+      "title": "Deep Learning Specialization",
+      "provider": "Coursera",
+      "field": "Business / Personal Development",
+      "skills": [
+        "communication",
+        "project management",
+        "time management",
+        "leadership",
+        "problem solving",
+        "business writing",
+        "negotiation",
+        "critical thinking",
+        "teamwork"
+      ],
+      "level": "Intermediate",
+      "duration": "3 months",
+      "price": "Subscription (Coursera Monthly)",
+      "course_link": "\nhttps://www.coursera.org/specializations/deep-learning\n"
+    },
+    {
+      "id": 49,
+      "title": "Docker and Kubernetes: The Complete Guide",
+      "provider": "Udemy",
+      "field": "Cloud Computing / DevOps",
+      "skills": [
+        "docker",
+        "kubernetes",
+        "containerization",
+        "ci/cd",
+        "devops",
+        "deployment",
+        "microservices",
+        "cloud computing",
+        "aws",
+        "github"
+      ],
+      "level": "Intermediate",
+      "duration": "21h 35m",
+      "price": "99.99 USD",
+      "course_link": "\nhttps://www.udemy.com/course/docker-and-kubernetes-the-complete-guide/"
+    },
+    {
+      "id": 48,
+      "title": "MLOps | Machine Learning Operations Specialization",
+      "provider": "Coursera",
+      "field": "AI / Machine Learning / DevOps",
+      "skills": [
+        "mlops",
+        "model deployment",
+        "cloud computing",
+        "devops",
+        "containerization",
+        "data pipelines",
+        "experiment tracking",
+        "data analysis",
+        "python",
+        "aws",
+        "azure",
+        "machine learning"
+      ],
+      "level": "Advanced",
+      "duration": "6 months                        ",
+      "price": "Subscription (Coursera Monthly)",
+      "course_link": "\nhttps://www.coursera.org/specializations/mlops-machine-learning-duke\n"
+    }
+  ],
+  "job_courses": [
+    {
+      "job_id": 1,
+      "course_id": 1
+    },
+    {
+      "job_id": 1,
+      "course_id": 2
+    },
+    {
+      "job_id": 2,
+      "course_id": 3
+    },
+    {
+      "job_id": 2,
+      "course_id": 4
+    },
+    {
+      "job_id": 2,
+      "course_id": 5
+    },
+    {
+      "job_id": 2,
+      "course_id": 6
+    },
+    {
+      "job_id": 3,
+      "course_id": 7
+    },
+    {
+      "job_id": 3,
+      "course_id": 8
+    },
+    {
+      "job_id": 3,
+      "course_id": 9
+    },
+    {
+      "job_id": 3,
+      "course_id": 10
+    },
+    {
+      "job_id": 3,
+      "course_id": 11
+    },
+    {
+      "job_id": 4,
+      "course_id": 12
+    },
+    {
+      "job_id": 4,
+      "course_id": 13
+    },
+    {
+      "job_id": 4,
+      "course_id": 14
+    },
+    {
+      "job_id": 4,
+      "course_id": 15
+    },
+    {
+      "job_id": 5,
+      "course_id": 16
+    },
+    {
+      "job_id": 5,
+      "course_id": 17
+    },
+    {
+      "job_id": 5,
+      "course_id": 18
+    },
+    {
+      "job_id": 6,
+      "course_id": 19
+    },
+    {
+      "job_id": 6,
+      "course_id": 20
+    },
+    {
+      "job_id": 6,
+      "course_id": 21
+    },
+    {
+      "job_id": 6,
+      "course_id": 22
+    },
+    {
+      "job_id": 6,
+      "course_id": 23
+    },
+    {
+      "job_id": 7,
+      "course_id": 24
+    },
+    {
+      "job_id": 7,
+      "course_id": 25
+    },
+    {
+      "job_id": 7,
+      "course_id": 26
+    },
+    {
+      "job_id": 8,
+      "course_id": 27
+    },
+    {
+      "job_id": 8,
+      "course_id": 28
+    },
+    {
+      "job_id": 8,
+      "course_id": 29
+    },
+    {
+      "job_id": 8,
+      "course_id": 30
+    },
+    {
+      "job_id": 9,
+      "course_id": 31
+    },
+    {
+      "job_id": 9,
+      "course_id": 32
+    },
+    {
+      "job_id": 9,
+      "course_id": 33
+    },
+    {
+      "job_id": 9,
+      "course_id": 34
+    },
+    {
+      "job_id": 10,
+      "course_id": 35
+    },
+    {
+      "job_id": 10,
+      "course_id": 36
+    },
+    {
+      "job_id": 10,
+      "course_id": 37
+    },
+    {
+      "job_id": 11,
+      "course_id": 38
+    },
+    {
+      "job_id": 11,
+      "course_id": 39
+    },
+    {
+      "job_id": 11,
+      "course_id": 40
+    },
+    {
+      "job_id": 11,
+      "course_id": 41
+    },
+    {
+      "job_id": 12,
+      "course_id": 42
+    },
+    {
+      "job_id": 12,
+      "course_id": 43
+    },
+    {
+      "job_id": 12,
+      "course_id": 44
+    },
+    {
+      "job_id": 12,
+      "course_id": 45
+    },
+    {
+      "job_id": 13,
+      "course_id": 46
+    },
+    {
+      "job_id": 13,
+      "course_id": 47
+    },
+    {
+      "job_id": 13,
+      "course_id": 48
+    },
+    {
+      "job_id": 13,
+      "course_id": 49
+    }
+  ]
+}

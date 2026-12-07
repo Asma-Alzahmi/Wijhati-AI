@@ -1,0 +1,29 @@
+# dependencies
+node_modules
+app_backend/node_modules
+.npm-cache/
+.cache/
+
+# environment variables
+.env
+.env.*
+!.env.example
+app_backend/.env
+app_backend/.env.*
+!app_backend/.env.example
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# build output
+dist
+build
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# editor
+.vscode
