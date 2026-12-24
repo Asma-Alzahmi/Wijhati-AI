@@ -18,7 +18,6 @@ This project now runs without PostgreSQL.
 - Storage: local JSON file
 - LLM: Ollama local model, default `llama3.1:8b`
 
-![Demo](./demo.png)
 
 ## Technologies
 
